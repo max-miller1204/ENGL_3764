@@ -1,0 +1,136 @@
+P1:Plain Language: An Introduction, History, and Techniques
+
+language.jpg
+
+Figure 1. A Venn diagram introduces the principle that plain language and specialized language overlap and form a juncture where technical writers do their work. As a complementary term, rhetorical awareness refers to the decisions technical writers make when using plain language or specialized language relative to a message's audience, purpose, and timing.
+Introduction
+
+Effective technical writing frequently adheres to principles of plain language. 
+
+But what is plain language, and why as a technical writer should you care? For a moment, forget that in the future you will spend some of your time writing in the workplace. Just be a human moving through life, living and working and playing, until one day you pick up a government document to read one of the following paragraphs:
+
+Under 25 CFR §1.4(b), the Secretary of the Interior may in specific cases or in specific geographic areas, adopt or make applicable to off-reservation Indian lands all or any part of such laws, ordinances, codes, resolutions, rules or other regulations of the State and political subdivisions in which the land is located as the Secretary shall determine to be in the best interest of the Indian owner or owners in achieving the highest and best use of such property.
+
+If a deponent fails to answer a question propounded, or a party upon whom a request is made under § 4.70, or a party on whom interrogatories are served fails to adequately respond or objects to the request, or any part thereof, or fails to permit inspection as requested, the discovering party may move the administrative law judge for an order compelling a response or inspection in accordance with the request. [1
+
+Links to an external site.]
+
+Even without knowing what plain language is, would you consider either of these paragraphs to be an example of it? Probably not. The language probably reads as specialized, like the sort of thing you would find in a document written by lawyers or government officials.  
+
+Specialized language has its place in the world, but there are also outlandish and extreme examples of specialized language that may make us cringe, especially when we are not specialists in a given area. Specialized language does oblige some legal processes, of course, and it is also evident in important domains, such as health and medicine. We wouldn't want a surgeon asking for "that pointy doohickey," would we? The point here is that plain language has its place. Specialized language has its place. Determine when and where and why one should be preferred over the other--that's the challenge routinely engaged by technical writers.
+
+Fundamentally, the plain language movement is concerned with ethical accessibility for government documents. The United States aspires to be a representative democracy, so government activity must be maximally accessible, even to citizens who may have a difficult time making meaning from specialized language. The indecipherability of some government writing is precisely the reason that within the last forty years, movements have arisen all over the world that seek simpler, more accessible style in public documents: plain language.
+History
+
+The distinction drawn between plain language and specialized language is not new. The ethical goal of making language widely accessible has been  applied to a variety of writing genres, but was likely first applied in the oral tradition. Roman Stoic statesman, philosopher, and dramatist Seneca the Younger
+
+Links to an external site. (ca. 4 BCE – 65 CE) argued for a rhetorical style that focused on “clarity, conciseness, and appropriateness."1 
+
+It was not, however, until the early 20th century that the idea of plain language took root more firmly. Twentieth century grammar handbooks and such writing style guides as William Strunk, Jr. and E.B. White’s The Elements of Style (1918; revised repeatedly) and Joseph Williams’ Style: Toward Clarity and Grace
+
+Links to an external site. stress simplicity and clarity of writing. Williams' work is especially important because his guidance was based on research on readers and how they process language. These efforts have have continued to gain status for an almost obvious reason:  if a reader cannot understand what you write, then what you write fails to do work in the world. The important point here is that the accessibility of a text is determined by its audience. If readers cannot understand it, the document has failed and its meaning is stunted.
+
+The basic principle of writing in a way that is appropriate for a general, non-specialist audience becomes even more crucial when applied to documents in the civic sphere: tax forms, Medicare insurance claims, bills on the ballot for a vote, instructions on how to operate a propane heater or install a saw blade, reports on how to improve pedestrian safety at a busy intersection, and the list goes on.
+
+As a result, since the 1970s, writing practitioners who produce public documents—and, even more recently, government agencies—have called for a renewed commitment to plain language.  
+
+Links to an external site.
+
+The Center for Plain Language
+
+Links to an external site. indicates that language is plain if the people who are the audience for that communication can quickly and easily
+
+    find what they need
+    understand what they find
+    act appropriately on that understanding.
+
+Finally, even the United States government has gotten in on the act. Its Plain Writing Act of 2010
+was created to "improve the effectiveness and accountability of Federal agencies to the public by promoting clear Government communication that the public can understand and use." The government's web site—plainlanguage.gov
+
+Links to an external site.—provides an extended definition written material is in plain language if your audience can:
+
+    Find what they need;
+    Understand what they find; and
+    Use what they find to meet their needs.
+
+Notice that this bulleted list nearly matches the CPL’s definition, but it applies the principle of plain language to the third item so it is easier to understand.
+
+Now that you understand why plain language is important and know a bit about the historical movement, you need to explore how to achieve it in your own writing.
+Techniques for Writing Accessible Prose
+
+It is one thing to know about the distinction between plain language and specialized language, but it is quite another to be able to make decisions and to apply this thinking to your own writing. Advice about stylistic clarity is abundant, and yet, as with so much of the wisdom about effective communication, it takes practice. 
+
+Plainlanguage.gov
+
+Links to an external site. makes several suggestions about how you can accomplish plain language, such as using
+
+    Logical organization with the reader in mind
+    “You” and other pronouns
+    Active voice
+    Short sentences
+    Common, everyday words
+    Easy-to-read design features.
+
+Your training and preparation in technical writing takes seriously making judgments at the boundary between plain language and specialized language, and these boundaries work differently from one field to another, and from one domain (academia) to another (industry). Nevertheless, varying situations aside, the following principles are valuable for writers who must write for mixed audiences while navigating specialized and plain, accessible registers. At its simplest, shorter sentences driven by concrete nouns, active verbs, and common words yield plain language.
+
+There are three specific techniques you can use to make your writing more concise and easy to understand:
+
+    Prefer active verbs (Double-check less action-oriented and "to be" verbs)
+    Prefer fewer prepositions, when possible, and
+    Convert nominalizations back into verbs. Nominalizations are the -ion words we get when a verb is made into a noun (e.g., the nominalization "reaction" comes from the verb, to react; the nominalization "construction" comes from the verb, to construct, and so on).
+
+Prefer Active Verbs
+
+Less action-oriented verbs are those verbs with simple past tenses that end in -d or -t, like warn (warned), love (loved), sleep (slept). "To be" verbs, or equatives (like an equals sign) are those that indicate a state of being: is, are, was, were, been, being. Notice how each of the "to be" verbs could be substituted with "=". This simply says one thing is another, rather than signaling action or any transfer of energy in the sentence.
+
+When you use weak and "to be" verbs in your writing, you almost invariably increase the number of words you will need.
+
+To revise your verbs, avoid
+
+    Hiding the Actor: Look for who or what is performing the action in the sentence and make sure that actor is the subject of your sentence. Move the actor as close to the beginning of the sentence as you can. Not The decision was made by the students, but The students made the decision.
+    Weak Beginnings: When possible, avoid beginning sentences with It is, There is, or There are.
+    Is + -ing Constructions:  Also called present progress verbs, constructions like is happening, is deciding, is learning weaken writing. Avoid them by selecting the present tense: happens, decides, learns.
+
+Look for these constructions in your writing and try to reduce them. Becoming aware of them may take practice. In time, your writing will become clearer if you learn to locate these patterns and revise them to be more active.
+Prefer Fewer Prepositions
+
+Prepositions orient the subject and verb (or actor and action) of the sentence. Prepositions usually precede a noun and indicate a spatial or positional relationship relationship: of, to, in, on, above, around, beneath, etc. They are important words, but too many of them in a single sentence can lengthen the text and muddle the meaning. 
+
+Here are some examples of sentences that are overly long because they are overloaded with prepositions (in bold italic):
+
+    Wordy (42 words, 10 prepositions):  It is a matter of the gravest possible importance to the health of anyone with a history of a problem with disease of the heart that he or she should avoid the sort of foods with a high percentage of saturated fats.
+        Improved 1 (11 words, 2 prepositions): Anyone with a history of heart disease should avoid saturated fats.1 
+
+        Links to an external site.
+
+    Wordy (18 words, 5 prepositions): There is no current estimate of the number of boxes of records in the possession of the school.
+        Improved (14 words, 2 prepositions): We have no current estimate of how many boxes of records the school possesses.2 
+
+        Links to an external site.
+
+    Wordy (20 words, 5 prepositions): A knowledge of correct trial procedures is the duty of all of the members of the bar of this state.
+        Improved (9 words, 0 prepositions): All state bar members must know correct trial procedures.3 
+
+        Links to an external site.
+
+Look for prepositions in your writing and see if you can reduce the number by creating more verbs and adjectival phrases.
+Convert Nominalizations
+
+A nominalization is a noun that is created from a verb or adjective. When you use a nominalization, you basically need more words to say what you need to say. Your goal is to turn nominalizations back into verbs whenever possible.
+
+See how making the switch improves these sentences
+
+Links to an external site.:
+
+    Wordy: We should take into consideration several factors.
+        Improved: We should consider several factors.
+    Wordy: They gave us information about the new research program.
+        Improved: They informed us about the new research program.
+    Wordy: Their interpretation of the implementation of the institute’s program was insightful.
+        Improved: They insightfully interpreted how the institute implemented its program.
+
+Look for any word in your writing that ends in -ion and see if you can turn it into a verb.
+
+These techniques result in writing that is more concise and clear.
+
+1Auski, Peter. Christian Plain Style: The Evolution of a Spiritual Ideal. London: McGill-Queen's University Press, 1995. 61.

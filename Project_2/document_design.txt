@@ -1,0 +1,638 @@
+
+3. DOCUMENT DESIGN
+
+Document design is the “nuts and bolts” of technical writing. No matter how brilliant or important the content, if it is not formatted in way that enhances readability, it will likely not receive the attention it deserves. This section includes the information on how technical writers use formatting features to optimize readability.
+
+Chapter 3 Learning Objectives
+
+This chapter covers the following topics:
+
+3.1  Readability: Understand the importance of “readability” to your technical audience, and what that looks like in technical documents.
+
+3.2  Headings (See the Headings PowerPoint): Understand how to use headings to organize information logically to enhance readers’ comprehension.
+
+3.3  Lists (See the Lists PowerPoint): Understand the rules for embedding various kinds of lists in your documents to emphasize key points and simplify text.
+
+3.4  Figures and Tables (see the Visuals – Tables and Figures PowerPoint): Understand how to integrate various kinds of figures and tables into documents to effectively present visual data and images.
+
+3.5 Style Tips: Apply revision strategies to enhance clarity and readability.
+
+ 3.1 KEY CONCEPT: Readability
+
+All documents have a purpose—to persuade, to inform, to instruct, to entertain—but the first and foremost purpose of any document is to be read. Choosing effective document design enhances the readability or usability of your document so that the target audience is more likely to get the message you want them to receive, and your document is more likely to achieve your intended purpose.
+
+Choose document design elements that make your document “user friendly” for the target audience. Keep in mind that people do not read technical writing for pleasure; they read it because they have to; it’s part of their job. And since “time is money,” the longer it takes to read the document, the higher the “cost.” Your job as the document designer is to make their reading process as easy, clear, useful and efficient as possible by using all the tools at your disposal.
+
+Designing a document is like designing anything else:  you must define your purpose (the goals and objectives you hope your document achieves, as well as the constraints — such as word count and format — that you must abide by), understand your audience (who will read this document and why), and choose design features that will best achieve your purpose and best suite the target audience. In essence, you must understand the Rhetorical Situation (see Chapter 1.3) in which you find yourself: Who is communicating with whom about what and why? What kind of document design and formatting can help you most effectively convey the desired message to that audience? You want to use the most effective rhetorical strategies at your disposal; document design is one of those strategies.
+Genres and Conventions
+
+As you learned in previous writing classes, readers in different contexts expect different textual features, depending on the type of document they are reading and their purpose. A reader of an online editorial can expect strongly worded arguments that may rely on inflammatory emotional language, but not be backed up with much empirical evidence;  we do not expect an online editorial to cite reliable sources in a scholarly format. In contrast, an academic reader expects the opposite: neutral, unemotional language, and plenty of empirical evidence to logically and validly support claims, with sources cited and documented in an appropriately academic bibliographical formats. These are some of the conventional expectations of the genres.
+
+It’s not only the content and rhetorical strategies that have differing conventions; documents also differ in how they are designed and formatted. All genres of writing adhere to certain conventions, in terms of content, the style of language used to express that content, and how the content is presented visually. If you look at an online news article (or an article in an actual newspaper), you will often notice consistent formatting features.
+Typical Newspaper Formatting Conventions
+
+    Large headlines, often using rhyme, alliteration, exaggeration or some other rhetorical device to grab attention (sometimes called “click bait”)
+    Very short paragraphs (generally 1-3 sentences long)
+    Pictures related to the article
+    A cut out box with a particularly attention-grabbing quotation from the article in larger, bolder print (to get readers interested in the article)
+    Advertisements on the side.
+
+It is important for writers to understand the conventions of the genre in which they are writing. Conventions are the “rules” or expectations that readers/viewers have for that particular genre or medium. If you do not follow the target readers’ expectations, you run the risk of confusing them—or worse, damaging your credibility—and therefore not effectively conveying your message and fulfilling your purpose. Think of document design as “visual rhetoric.”  Make document design choices that best conform to the expectations of the genre and audience, and that most effectively convey the message you want to send.
+Style Guides and Templates
+
+In many writing contexts, style guides and templates will be available. Style guides dictate the general rules and guidelines that should be followed; templates offer specific content and formatting requirements for specific kinds of documents. Academic publishers make style guides available to prospective authors so that they know how to properly write and format documents they submit for publication. Newspapers, academic journals, organizations, and businesses often have their own “in house” style that must be followed by all writers within that organization. A company may have specific templates, for example, a Memo template, that all employees must follow, in order to ensure consistency of messaging.
+
+You likely had a style guide to help you format your written assignments for your Academic Writing class, and in Science classes, you likely had a template to help you organize Lab Reports.
+
+EXERCISE 3.1 List some conventions of academic formatting
+
+Examine the formatting in Figure 3.1.1 below and list some of characteristics that adhere to academic writing format requirements that you are familiar with. It does not matter if you cannot read the text; simply examine the formatting.
+An excerpt from an typical academic essay. It contains info about the student and course, a centred title, and double-spaced text with the first line of each paragraph indented
+Figure 3.1.1 Page Excerpt from an Academic Essay.
+
+Now examine the document in Figure 3.1.2. What differences do you notice? List some of the features that differ from the academic writing sample above. Consider why typical readers of technical writing would find these features desirable. Which document would you rather read?
+An excerpt from a Technical Report. It includes headings and sub-headings, a figure, and lists
+Figure 3.1.2 Excerpt from a Technical Report.
+
+Technical writing makes use of several typical design features to organize information efficiently and enhance readability. These include headings, lists, figures, and tables, as well as strategic use of passive space around all of these features and text. Each company, publisher, or organization may have its own style guide to which all writers within that organization, or those wishing to contribute written material, must adhere. All work written for ENGR 120 and 240 should adhere to the ENGR 120/240 style guide. An excerpt from this style guide, listing the main formatting requirements for all assignments, is presented below.
+Style Guide For ENGR 120 and 240 Written Assignments
+
+Most workplace documents are created using Microsoft Office products (Word, Excel, and PowerPoint). This is generally industry standard, so it is crucial that you learn how to use these programs effectively to create sophisticated workplace documents.
+
+The general specifications of technical writing documents in WORD are as follows:
+Margins 	1-1.5 inches on all sides
+If you are binding your report, leave a 2-inch left margin
+Body Text Font 	A serif font such as Times, Times New Roman, Cambria, etc.**
+Heading Font 	A sans serif font such as Ariel or Calibri
+Font Size 	11-12 point serif font (12 is preferred) for body text
+12-20 point sans serif font for headings
+
+Generally technical writing is single spaced, the first line of each paragraph is not indented, and an extra space is placed between paragraphs. Letters and Memos are always single spaced; reports may be single, 1.5 spaced. Drafts are often double spaced to make room for comments. Paragraphs tend to be no longer than 10 lines long, and each line should avoid having more than 15-20 words.
+
+Justify your left margin only; leave a “ragged right” edge. This is considered much more “reader friendly” than fully justified margins.  In some cases, fully justifying your left and right margins results in odd spacing between words that can be disorienting to the reader.
+
+NOTE: For specific document elements such as title page, letter of transmittal, and table of contents, see “Engineering Co-op Work Term Report Guideline” (.pdf).
+
+The rest of this chapter offers specific and detailed information on how and why technical writers use the following document design features:
+
+    Headings: headings and subheadings provide a clearly visible organization and structure that allows readers to read selectively and preview information. There are several guidelines for font style, size and color to help design headings effectively.
+    Lists: lists provide a way to concisely and efficiently convey information and emphasize ideas. There are several kinds of lists, each used for specific purposes.
+    Figures and Tables: visual representations of data and concepts offer a reader a break from sentence and paragraphs, and provide additional ways to understand information.
+    Passive Space: leaving blank spaces strategically on the page (around lists, figures, and headings, and between paragraphs) helps the reader to absorb the information in the “active” space more effectively, and helps create a visually appealing look.
+
+** NOTE: Traditionally, serif fonts have been preferred for body text as they were considered more “readable” in paragraph form, especially in print media. However, recent research has suggested that the serif fonts are less readable for people who have visual impairments or disabilities related to perceiving written text.  In addition, sans serif fonts are considered more readable on a screen.[1] This is one reason why Microsoft Word has changed its default body font from Cambria or Times New Roman to Calibri, which is a sans serif font. It is wise to check with the intended audience to see which is preferred.
+
+ 3.2 Headings
+
+Headings are standard features of technical documents that serve several important functions:
+
+    Provide organizational overview of the document
+    Show logical development of ideas
+    Show hierarchical relationship of ideas (headings, sub-headings)
+    Allow the reader to scan and read selectively
+    Increase readability of the document by providing breaks and white space.
+
+Effective headings use concrete, descriptive language to tell the reader what to expect from the content of each section. Avoid “function” headings when writing technical reports. Function headings are used in documents that have consistent structures, such as science lab reports, when each section must fulfill a particular function. For example,
+
+    Introduction
+    Materials
+    Procedure/Methodology
+    Data/Results
+    Discussion/Conclusions
+    References
+
+Technical reports are usually not so strictly organized or predictable.  Readers will find it much more helpful if headings concretely describe the content of each section rather than the function.
+
+Note the differences in the two Tables of Contents in Figure 3.2.1, each generated automatically from headings within their respective documents. Which one gives a clear idea of the content of the report?
+the box on the left shows a table of contents using only function based headings (Introduction, Problem Definition, Proposed Solution, Benefits, Conclusion, Recommendation, References. Table 1. Figure 1. The box on the right contains a table of contents using descriptive headings and captions: Ski Lift Safety Issues, Deropement Problems in Tow Lifts, Propsed Rope Catcher Solution, Benefits of Implementation, Resolving the Safety Issues, Recommendation, References. Table 1. Cost breakdown for one tower installation. Figure 1. Proposed Retainment Device
+Figure 3.2.1 Function-based vs Descriptive Headings. [Image description]
+General Principles for Designing Headings
+
+When designing the headings in your document, keep in mind these general principles:
+
+    Hierarchical Relationship of Ideas: use font size, boldness, typography and color to indicate the relative importance of ideas and how they inter-connect. In general, first level headings are larger and bolder than second and subsequent level headings.
+    Consistency: if you use headings, every section must have a heading. Make sure your headings at each level are consistent in design (font, size, color, indentation, etc.) Use the STYLES function in Word to help design and maintain effective and consistent headings throughout your document. Use consistent, parallel phrasing as well.
+    Readability: leave passive space above and below headings. There should always be slightly more space above the heading than below it. As a general guideline, use 2-4 headings per page in short reports. Avoid overusing headings.
+    Specificity: use descriptive headings that inform the reader of the content of each section. Avoid vague headings, and avoid using too many headings. Headings may use a numeric system, if there are many sub-sections. According the Engineering Work Term Report Guideline (pdf), headings may be numbered using Arabic numerals only—not Roman Numerals or letters.
+
+SUMMARY:  DO and DON’T rules when designing headings
+
+DO the following:
+
+    Use a sans serif font for your headings
+    Use descriptive (rather than functional) headings
+    Make sure there is slightly more white space above a heading than below it
+    A heading must have a block of text below it.
+
+DON’T do the following:
+
+    Do not “stack” headings. Avoid stacking one heading directly below another. A heading is like a chapter title; it must have at least a sentence of information below it.  Stacked headings can indicate inefficient organization of information.
+    Do not overuse headings. Keep in mind that every sentence does not require its own heading, nor does every paragraph. Ideally, a heading should have at least one, often several, paragraphs of text below it. A heading defines a SECTION of the document. Overuse of headings indicates an inefficient organization of ideas that needs revision.
+
+    Do not use a heading to introduce a table, figure, or list. You must have text below a heading that introduces and explains the figure or table. A list requires a lead-in sentence to explain what this is a list of.
+
+    Avoid creating “lone headings” at any level of your document. In the example below, there are 2 first-level headings, 2 second-level headings, and 2 third-level headings. Having only one heading at a level is like having only one item in a list. Try to avoid it.
+
+    Avoid creating “widows and orphans” by leaving a heading at the bottom of the page with no body text below it. Insert a hard page break before your heading to avoid this.
+    Don’t refer to a heading as “this” in the body text below it. Begin your sentence as if the heading were not there. Never start a new section with a pronoun that refers to a previous idea.
+
+The examples below illustrate the use of heading sizes and font types, with numbered headings and without, to show the relationship of ideas within the report. The headings were created using the Styles option in Word.
+
+Level One Headings
+
+First level headings should be the largest, and should be bolded. You might consider using ALL CAPS, but avoid this if the headings are along.
+
+Level Two Headings
+
+Second level headings should be slightly smaller or in some way distinguished from first level headings. You might consider indenting the heading and aligning the subsequent blocks of text.
+
+Level Three Headings
+
+Third level headings, if you use them should be further distinguished by smaller size, italicizing, and/or indenting them. And so on…
+
+Using the Styles function in Word, as well as the Document Elements, allows you to auto-create a table of contents from the headings in your documents. These will automatically update as you revise your document and add sections, which will save you considerable time in the long run. Similarly, you can also create an automatic Table of Figures if you use the Caption function. Learning how to use these formatting tools will make your report writing much easier, and will allow you combine sections written by different team members easily and effectively. Use the tutorials in Word, or search for current online video tutorials showing how to use these tools.
+
+1. Straw Bale Construction
+
+Under this first level heading you will find text all about straw bale construction. It will go on for several lines. If there is a Section numbered “1”, there will also be a 2. Section. Avoid lone headings.
+
+1.1. Post and Beam with Straw Bale Infill
+
+This section may align directly under the previous heading, or be indented.
+
+This will not be a lone heading; this section will have a more than one heading at this level (1.2 and maybe a 1.3).
+
+1.1.1. Relevance
+
+This third level heading is indented, and smaller or in italics to set it off from second level heading. Again, if you have a number 1.1.1 heading, you should have a number 1.1.2, etc.
+
+1.1.2. Additional Third Level Heading
+
+Text should added below each heading. Avoid stacked headings.
+
+1.2. Additional Second Level Heading
+
+Text, text text…
+
+2. Cinder Block Construction
+
+More text… Make sure that you do not stack headings one on top of the other.
+
+EXERCISE 3.2 Review questions
+
+Answer the following review questions:
+
+    As a guideline, how many headings should you use per page?
+    What is an acceptable size range and font style for headings?
+    What are “widows and orphans” in the context of document design?
+    What are several purposes that headings can have in a document?
+    What are “lone headings”? Should you use them?
+    What are “stacked headings?”  Should you use them?
+    What is the difference between a “function” heading and a concrete or “descriptive” heading?
+    True or False: You should have more white space above a heading than below it.
+    True or False: A heading can be used to introduce a figure or a list.
+
+Further practice: 
+
+Review a document you have written, such as a research essay, and see if you can divide it into logical sections introduced by concrete, descriptive headings.
+
+Review the Headings PowerPoint.
+Image descriptions
+
+Figure 3.2.1 image description:
+
+Function-based headings:
+
+    Introduction
+    Problem Definition
+    Proposed Solution
+    Benefits
+    Conclusion
+    Recommendation
+    References
+    Table 1
+    Figure 1.
+
+Descriptive headings:
+
+    Ski Lift Safety Issues
+    Deropement Problems in Tow Lifts
+    Proposed Rope Catcher Solution
+    Benefits of Implementation
+    Resolving the Safety Issues
+    Recommendation
+    References.
+    Table 1. Cost breakdown for one tower installation.
+    Figure 1. Proposed Retainment Device
+
+ 3.3 Lists
+
+Lists, when used correctly, can be a technical writer’s—and reader’s—best friend. Lists allow you to emphasize important ideas. They also increase the readability of text by simplifying long sentences or paragraphs and adding aesthetic passive space to make reading more pleasant. However, using the wrong kind of list or poorly formatting a list can create confusion rather than enhance readability. Therefore, it is important to understand the various types of lists and how and why to use them.
+
+Example Lead-in Sentences for Lists
+
+Adhere to the following guidelines when creating lists of any kind:
+
+    Include between 2-8 items in a list. You must have at least two items in a list (or it’s not a list; it’s just an item). Avoid having more than 8 items in a list, as too many items can have the reverse effect. If you emphasize too many ideas, you end up emphasizing nothing. NASA recommends no more than 8 steps in an emergency procedure; more than 8 can be overwhelming in a crisis situation.
+    Try to avoid splitting a list over two pages if possible.
+    Avoid overusing lists. A list should always have explanatory text around it to indicate what this is a list of and why it is needed. A series of lists does not give a reader adequate information and context.
+    Adjust spacing before, after, and within lists to enhance readability. Avoid having a list of information all scrunched up into a dense block of text; this defeats the purpose of enhancing readability.
+    Capitalize the first letter of each list item.
+    Use parallel phrasing for each listed item (note that each item in this list starts with a verb that is bolded only to catch your attention, not as a style you must follow).
+    Never use a heading to introduce a list.
+
+Each kind of list is suited for specific purposes. All lists must conform to a set of rules of construction and formatting. Learning to use the Paragraph formatting tool in Word (see Figure 3.3.1) is crucial to designing effective lists.
+""
+Figure 3.3.1 Screenshot of Paragraph tools in Word 2010; you can auto-create lists using the top left buttons.
+
+NOTE: If you are making lists by hitting ENTER then TAB and then a dash, you are doing it wrong, and this will make future editing and maintaining readability very difficult if not impossible. Especially when writing documents collaboratively that will need extensive revision and editing, you must make sure to use the correct formatting tools.
+Common Types of Lists
+
+Just as bar graphs serve a different purpose than pie charts, different kinds of lists also serve different purposes. This section will describe when and how to use the following five commonly used types of lists:
+
+    Bullet Lists: use when order of listed items is not important
+    Numbered Lists: use when order is important, such as steps in instructions
+    In-sentence Lists: use when you want to maintain sentence structure and paragraphing, and have a short list (2-4 items)
+    Labeled Lists: use when the listed items require some explanation or amplification (like this one)
+    Nested Lists: use when listed items have sub-lists (list within a list).
+
+Bullet Lists
+
+Bullet lists are the most commonly used kind of list. They are effective when
+
+    You want to emphasize two or more items
+    You can place the items in any order (no particular order is required)
+    You want to add white space to your document to enhance readability.
+
+Bullet list items should generally be short (a word or a phrase). If you find your bulleted items are longer than this, consider using another kind of list, such as a labeled list or a nested list.
+Numbered Lists
+
+Use numbered lists when the order of the listed items is important and ideas must be expressed in chronological order. For example, use a numbered list when you must enumerate a series of steps in instructions, or when you are introducing ideas that will be discussed in a certain order in the following text. If you have a list of more than 8 items, consider breaking up the list in two or more stages or categories (Steps in Stage 1, Steps in Stage 2, etc.).
+Sample Numbered List
+
+Revision of your document should be undertaken in 4 stages done in the following order:
+
+    Check formatting for readability
+    Review content to ensure the document contains all necessary information
+    Edit sentence style and structure to ensure ideas are clearly and correctly expressed in a formal and precise manner
+    Proofread for grammar, spelling, punctuation and usage errors.
+
+NOTE:  The 4 steps in the sample numbered list each begin with a verb (check, review, edit, and proofread), indicating what the reader should do, and the numbers indicate the order in which these steps should be performed.
+In-Sentence Lists
+
+Use in-sentence lists when you want to (a) keep paragraph style, (b) to avoid having too many lists on one page, and (c) when the list items are relatively short and can be expressed in a sentence clearly without creating a run-on. The previous sentence is an example of an in-sentence list. Note that a bracketed, lower-case letter introduces each listed item.
+
+Typically, in-sentence lists have 2-4 items. Generally avoid putting more than 4 items in this kind of list (unless they are very short), or your sentence might become difficult to read.
+Labeled Lists
+
+Use a labeled list when you are listing items that need further explanation. These can be bulleted or numbered. Start the list item with the word or term (the “label”), placed in italics (or bold) and followed by a colon. After the colon, write the explanation or amplification of the term or concept in normal body text.
+Sample Labeled Lists (two formats)
+
+The course assessment plan includes three main written assignments given in the following order:
+
+    Report One: an internal proposal written in Memo format
+    Report Two: an internal proposal written in Short Report format
+    Report Three: A comparative recommendation report written for an external client in Long Report format.
+
+The plan also includes two oral presentations:
+
+    Presentation 1: Individual or pair presentation on a technical writing topic (worth 5%)
+    Presentation 2: Team presentation giving a progress report on Report 3 (worth 10%).
+
+Make sure the label portions (before the colon) are phrased consistently and either italicized or bolded for emphasis; try to make the explanations that follow roughly equal in length and detail.
+Nested Lists
+
+A “nested” list is a list-within-a-list or a list with sub-listed items. These can be useful for avoiding overly long bullet lists by categorizing items into sub-lists. Note the long bullet list on the left does not effectively categorize items, so emphasis is lost. The Nested List is more effective.
+Sample Bullet List (too long)
+	Sample Nested List
+
+Every restaurant should contain the following beverage containers:
+
+    Coffee cups/mugs
+    Latte bowls
+    Tea cups
+    Travel mugs
+    Water glasses
+    Red Wine glasses
+    White wine glasses
+    Beer glasses
+    Beer steins
+    Cocktail glasses
+    Shot glasses
+    Reusable plastic cups.
+
+(12 items is too many for one list!)
+	
+
+Every restaurant should contain the following kinds of beverage containers:
+
+    Hot beverage containers
+        Coffee mugs/cups
+        Latte bowls
+        Tea cups
+        Travel mugs
+    Cold beverage containers
+        Water glasses
+        Red wine glasses
+        White wine glasses
+        Beer glasses
+        Beer steins
+        Cocktail glasses
+        Shot glasses
+        Reusable plastic cups.
+
+This is not an exhaustive list of the kinds of lists you may run across in your technical reading. These are simply the most common kinds of lists, and ones you should be able to identify and use effectively in your technical writing assignments to enhance readability.
+A Note on Punctuating the End of List Items
+
+Conventions for punctuating list items vary depending on the context. Legal writing tends to use more punctuation than technical writing (list items often end in semicolons and the final item is introduced by an “and”). In technical documents, because this style favors simplicity, you typically place a period only after the final item in your list. If each listed item has complete sentences within it, then you will place a period at the end of each list item. If you have a simple bullet list, you may omit the final period.
+
+EXERCISE 3.3 Identify the document design errors in the following example
+
+Five Kinds of List:
+
+        Bullet lists
+    numbered lists.
+    Lists can be written within a sentence using bracketed letters to introduce the list items.
+    nested list
+        Also called a “list within a list”
+    Labeled List
+
+Integrating Lists into Body Text
+
+Just as there are rules for constructing lists, there are rules for how to incorporate them into your text. Most importantly, a list must be introduced by a lead-in sentence (or clause) that contains both a subject and a verb. Technical writers often use the expression “the following” somewhere in the lead-in sentence to clearly indicate that a list of items will follow.
+
+If the lead-in is a complete sentence (ie. it could end in a period), it should end in a colon that introduces the listed items. If the sentence is not a complete thought, (ie. you could not put a period there) the lead-in should not end in any punctuation, and each listed item must be able to grammatically complete the lead-in sentence.
+Example Lead-in Sentences for Lists
+
+Complete lead-in sentence (ends in a colon)
+
+The term design project must allow students to incorporate the following elements into their solution:
+
+    Mechanical engineering principles
+    Electrical engineering knowledge
+    Software/programming basics.
+
+Partial lead-in sentence (no punctuation after lead-in)
+
+The term design project must allow students to design a solution using
+
+    Mechanical engineering principles
+    Electrical engineering knowledge
+    Software/programming basics.
+
+GRAMMAR TIP: One of the most common errors found in technical reports has to do with the introduction of lists and how these are punctuated. Here are some additional examples of how—and how NOT—to introduce lists.
+
+Don’t use a colon before a list unless the introduction to the list is a complete thought, that is, an independent clause. Remember this rule: if you can’t put a period there, then you can’t put a colon there.
+
+In some cases, a list might not be helpful and instead might just over-complicate your document. In such cases, list your ideas in sentence form, within the paragraph, as in the final panda example below. A page with too many lists looks like an outline instead of a coherently expressed series of ideas.
+
+Pandas have the following traits:☑
+
+    Black and white fur
+    Vegetarian diet
+    Excellent problem-solving skills.
+
+Common characteristics of pandas include: ×
+
+    Black and white fur
+    Vegetarian diet
+    Excellent problem-solving skills.
+
+	
+
+Pandas are: ×
+
+    Black and white
+    Vegetarian
+    Intelligent.
+
+Pandas are ☑
+
+    Black and white
+    Vegetarian
+    Intelligent.
+
+Pandas have black and white fur, eat a vegetarian diet, and can solve difficult problems. ☑
+
+EXERCISE 3.4 Which of the follow lead-ins should end in a colon? Which should end with no punctuation?
+
+    Our solution aims to meet the following objectives
+    The design constraints that must be considered are
+    All proposed designs must abide by the following constraints
+    The proposed solutions offers many tangible benefits, such as
+    The proposed solution offers the following tangible benefits
+
+EXERCISE 3.5 Identify the types of lists below
+1. List type: 	2. List type:
+Revision of your document should be undertaken in 4 stages:
+
+    Check formatting for readability
+
+    Review content to ensure the document contains all necessary information in a logical order
+
+    Edit sentence style and structure to make sure it is formal, clear, and correct
+
+    Proofread for grammar, punctuation, spelling, and format errors.
+
+	The assessment plan for this course includes three main writing tasks:
+
+    Report 1: an internal proposal written in memo format
+
+    Report 2: an internal proposal written in short report format
+
+    Report 3: an external Comparative Recommendation Report, written in long report format.
+
+3. List type: 	4. List type:
+The 7 Cs refers to seven characteristics of effective professional writing. This writing should be
+
+    Clear
+
+    Concise
+
+    Concrete
+
+    Coherent
+
+    Correct
+
+    Complete
+
+    Courteous.
+
+	The term design project tests your knowledge of the following principles:
+
+    Mechanical engineer
+
+        Forces
+
+        Torque
+
+        Gear trains
+
+    Electrical engineering
+
+        Sensors
+
+        Circuits.
+
+EXERCISE 3.6
+
+    Create your own list, using the Paragraph Tools in Word. For example, make a list of as many kinds of vehicles as you can think of, being as creative as you can. If you can think of more than 8, consider what kind of list would be most suitable.
+        Could you categorize them into nested lists? What kind of categories?
+        Consider what text would introduce and follow your list.
+        What kind of document would contain a list of vehicle types? Who would read it?
+    Read Farkas’ article on “Understanding and using PowerPoint” (.pdf)[1] and create a set of bullet-listed notes summarizing his ideas on “Criteria for Creating Bullet Points.”
+
+ 3.4 Figures and Tables
+
+Visual elements such as graphs, charts, tables, photographs, diagrams, and maps capture your readers’ attention and help them to understand your ideas more fully. They are like the illustrations that help tell the story. These visuals help to augment your written ideas and simplify complicated textual descriptions. They can help the reader understand a complicated process or visualize trends in the data. The key concept to remember here is that visuals clarify, illustrate, and augment your written text; they are not a replacement for written text. The old adage, “a picture is worth a thousand words” does not hold true in technical writing, but adding visuals may save you a hundred words or so of additional explanation and clarification. If you have visual elements in your document, they must be based on and supplement your written content. Throwing in “gratuitous graphics” just to decorate or take up space can confuse your reader.
+
+yin yang symbol, put in the document randomly to illustrate the point about "gratuitous graphics"
+
+It is important to choose the right kind of visual to convey the story you want your reader to understand. If visuals are poorly chosen or poorly designed for the task, they can actually confuse the reader and have negative consequences. For example, it’s very likely that the first thing you noticed when you opened this page was the image above. Did you wonder why is it there? Has it distracted you?
+Conventions for Integrating Visuals in your Document
+
+Each style of visual has its own conventions that you will recognize after you have seen enough of them. In addition, different publications have different style guides that dictate the specific of how to format and integrate visual elements.  In general, however, whenever you integrate any kind of visual, you should adhere to five key rules.
+Five Rules for Integrating Graphics into your Document
+
+    Give each visual a numbered caption that includes a clear descriptive title
+    Refer to the caption number within the body text and discuss its content
+    Label all units (x and y axes, legends, column box heads, parts of diagrams, etc)
+    Provide the source of the data and/or visual image if you did not create it yourself
+    Avoid distorting the data or image.
+
+In addition, visual elements should also be surrounded with sufficient passive space to emphasize the image and enhance its readability. If copying and pasting an image, make sure all elements are clear and the print size is readable. A visual that has been shrunk down to an unreadable size does not help the reader understand your ideas.  If at all possible, try to orient the visual image in the same direction as the body text.
+
+Examine Figure 3.4.1 below. Do you understand what information it conveys? What is missing?
+A graph with missing information. Image description available.
+Figure 3.4.1 [Image Description]
+
+If you look carefully, you might be able to guess what story this graph is telling. However, the lack of a descriptive caption and labelling of axes makes it impossible to know for sure. Compare it to Figure 3.4.2 below.
+A graph that contains all of the necessary labels. Image description available.
+Figure 3.4.2 Water Consumption in Edmonton during the 2010 Gold Medal Hockey Game. [1] [Image description]
+
+Figure 3.4.2 has a numbered caption (which I have just referred to in my paragraph), a descriptive title, and it has properly labelled x and y axes and legends. It also cites the source the graph was retrieved from in the caption using an in-text citation, which is linked to a full reference below.  The original image has not been distorted in any way. Thus, it follows the five key rules listed above.
+
+In addition to those five general rules, there are specific guidelines for implementing them. These are outlined in detail in the Faculty of Engineering Co-op Work Term Report Guideline (.pdf).
+Specific Guidelines for Integrating Graphics
+Terminology
+
+Visual elements are referred to as either Tables or Figures. Tables are made up of rows and columns and the cells usually have numbers in them (but may also have words or images). Figures refer to any visual elements—graphs, charts, diagrams, photos, etc.—that are not Tables. They may be included in the main sections of the report, or if they contain supplemental material they may be contained in an appendix. Try to ensure that figures and tables are not broken over two pages. Tables that require a full page might be best put in an appendix.
+Labeling Tables and Figures
+
+Tables and figures must all be labeled with numbered captions that clearly identify and describe them.  Figure captions are generally placed below the figures, while table captions must be placed above the tables. This is because we generally read tables from the top down, and therefore want to see the caption at the top. Figures are not always read top down. When you open a page and see a figure, the first thing you want to know is “what is that?” The caption below it should immediately identify what the figure represents for the reader.  If you choose to place figure captions above the figures, do so consistently throughout your document.
+
+Use the following conventions to assist the reader in understanding your graphics:
+
+    Numbering:  Table and Figures are numbered sequentially, but separately
+
+e.g. Table 1, Table 2, Figure 1, Figure 2, Table 3, etc.
+
+    Captioning: After the Figure or Table number, add a descriptive caption that clearly indicate what the figure or table illustrates without having to read anything else on the page.
+
+There are two systems for numbering figures and tables within your document:
+
+    Simple Consecutive Numbering: All figures and tables are numbered consecutively (Figure 1, Figure 2, Figure 3, Table 1, Table 2, Table, 3 etc.) throughout the document regardless of which section they are in.
+    Section-based Numbering: Within each section, figures and tables may be numbered sequentially through each section (e.g. Table 1.1 refers to the first table in section 1, Table 2.4 refers to the fourth table in section 2).
+
+If a large number of illustrations are presented, the latter option is the better choice. This can become confusing, however, when using sub-sections.
+
+If the table or figure that you present in your report was not created by you, but comes from other sources, you must include a reference for the original source in your caption: e.g.: Figure 1. Network Design [3]. You must ensure that all figures and tables represent data accurately and ethically, and that they do not distort data to create bias.
+
+Using the Insert → Caption … function will allow Word to keep track of the Figure and Table numbering for you, and allow you to auto-create a List of Figures and Tables at the beginning of your document.
+
+If you don’t use the Insert Caption function, then you should manually change the font of your captions to distinguish them from body text.  Caption font is usually slightly smaller than body font and is often italicized.  The numbered portion is often bolded in both the caption and in the in-paragraph reference to the figure or table.
+Referring to Tables and Figures in your Text
+
+Any figures or tables you use in your document must be discussed in your text. Use the following guidelines when discussing and referring to tables and figures:
+
+    Place the table/figure close to where it is first referred to in the text (preferably immediately below the paragraph in which it is first mentioned).
+    Refer to tables and figures in your text by their numbers, not their placement in the text. E.g, “See Figure 9 for a detailed schematic” (not “see the figure below”); “the test results are summarized in Table 1.”
+    When referring to a figure or table in your body text, it is helpful to place the reference in bold font.
+
+Selecting the Right Visual
+
+Table 3.1.1 lists common kinds of visual elements used in technical writing, along with their general purpose or description (for a more detailed discussion of how and when to use these kinds of visuals, see Graves and Graves.[2] Notice the “box head” on the top and “stubs” on the left are bolded and centred to enhance readability. Tables that have text in the cells instead of numbers can also be referred to as figures. Thus, Table 3.1.1 could have been captioned as Figure 3.7 instead.
+TABLE 3.1.1 Common types of illustrative graphics [Skip Table]
+Type of Visual 	Description and Purpose
+Tables 		Place detailed data/information in categories formatted into rows and columns for comparison; use when exact figures are important. Label column headings (box heads) and/or rows (stubs).
+Graphs 	Bar Graph 	Compare and contrast two or more subjects at the same point in time, or compare change over time.
+Column Graph 	Reveal change in a subject at regular intervals of time.
+Line Graph 	Show the degree and direction of change relative to two variables; compare items over time, show frequency or distribution, or show correlations.
+Charts 	Pie Chart 	Display the number and relative size of the divisions of a subject; shows relation of parts to a whole (parts must sum to 100% to make sense).
+Org. Chart 	Map the divisions and levels of responsibility or hierarchy within an organization.
+Flow Chart 	Show the sequence of steps in a process or procedure.
+Gantt Chart 	Indicates timelines for multi-stepped projects, especially used in proposals and progress reports.
+Illustrations 	Diagram 	Identify the parts of a subject and their spatial or functional relationship; emphasize detail or show dimensions.
+Photo 	Show what a subject looks like in realistic detail or show it being used.
+Animation 	Simulate a process, operation, or incident.
+Film clip 	Depict a process, operation, or incident in realistic detail.
+
+For more information on how to format a long report, see the Faculty of Engineering’s “Co-op Work Term Report Guidelines.” [3]
+
+EXERCISE 3.7 Design a figure to match the data
+
+Using what you have learned about figures and tables, create two different visual representations of the data described in the following paragraph. Explain why you chose those methods and list the pros and cons of each:
+
+We surveyed the students in 3 sections of ENGR 240 (total of 100 students) to gauge which aspect of the writing process they found most challenging: Pre-writing, Drafting, or Revising. The results among the 3 sections were consistent. Overall 50% of students said that they found the Pre-writing stage to be the most challenging, while 28% found the Drafting stage most difficult and 22% said the Revision stage was most challenging (see Figure 1). These results suggest that we should place more emphasis on teaching and practicing pre-writing strategies during the course.
+
+[create a Figure 1 and a descriptive caption that illustrates the data above]
+Additional Resources
+Review the Visuals – Tables and Figures in Reports PowerPoint.
+
+For a look at how professionals can animate data, check out Hans Rosling’s “The Joy of Stats” on YouTube [Online].
+Image descriptions
+
+Figure 3.4.1 image description:
+
+A graph with no figure number or caption and no x or y axis labels, so it is difficult to determine what point it is trying to make. It shows something rising and falling during a hockey game. This thing spikes at the end of each period and drops dramatically when Canada wins.
+
+[Return to Figure 3.4.1]
+
+Figure 3.4.2 image description:
+
+A graph charting water consumption in Edmonton during the 2010 Gold Medal Hockey Game. The graphs shows spikes in water consumption at the end of each period, followed by very low usage periods, especially near the end of the 3rd period, and between the end of the game and the medal ceremony. It also has a line depicting water usage the previous day, which was fairly steady throughout the day.
+
+ 3.5 Style Tips: Revising to Enhance Readability
+
+Anything that you write is designed to be read. That is its first and foremost purpose. Thus, increasing readability means increasing the functionality of your document in terms of both content and document design—making it “user friendly.” If your document is difficult to read because vocabulary, sentence structure, paragraphing, organization, or formatting is unclear, your reader will likely stop reading.
+
+The Revision Checklist below offers a step-by-step process for revising your document to achieve a readable style. It incorporates key information from Chapter 2: Professional Style and Chapter 3: Document Design. Implementing this checklist means doing several “passes” over your document, looking at different aspects each time. For example, in your “first pass,” review the entire document for overall formatting, content requirements, coherent flow of information, and appropriate tone.
+Revision Checklist
+
+1. First Pass: Document-level Review
+
+    Review specifications to ensure that you have included all required content.
+    Make sure your title, headings, subheading, and table/figure labels are clear and descriptive. Headings should clearly and efficiently indicate the content of that section; Figure and Table captions should clearly describe the content of the visual.
+    Make sure visual elements have appropriate passive space around them.
+    Make sure ideas flow in a logical order and explanations come in a timely manner. Make sure visuals illustrate your textual information.
+    Write “Reader-Centred” prose: determine the relationship between your purpose in writing and your reader’s purpose in reading. Give your readers the information they want and need to get from your document as efficiently as possible.
+    Make sure you are using an appropriate tone (neutral, objective, constructive, formal)
+
+2. Second Pass: Paragraph-level Review
+
+    Make sure each paragraph begins with a topic sentence that previews and/or summarizes the content to come.
+    Add coherent transitions to link one sentence logically to the next.
+    Cut unnecessary or irrelevant information.
+    Avoid overly long or short paragraphs (5-10 lines long is a reasonable guideline).
+
+3. Third Pass: Sentence-level Review
+
+    Watch sentence length; consider revising sentences longer than 25 words. Vary the length and structure of sentences.
+    Look at the ratio of verbs:number of words per sentence. Generally, the more verbs/words in the sentence, the better the sentence.
+    Use concrete, strong, active verbs – avoid vague, passive, verbs and “is/are/was/were/being” whenever feasible (move the –tion and –ment words up the verb scale).
+    Create a clear Actor/Action relationship (Subject-Verb).
+    Verbs like “make” “do” ‘have” and “get” have many possible meanings. Try to find more precise ones.
+    In general, keep subject and verb close together, and keep verb near the beginning of the sentence.
+
+4. Fourth Pass: Word-level Review
+
+    Use concrete, specific, precise words; avoid vague, abstract, generalizing words.
+    Match your vocabulary to your audience: experts can tolerate complex information with a lot of terminology; general readers require simpler, less detailed descriptions/explanations.
+    Use clear, plain language rather than pompous diction; write to express, not impress.
+    Avoid “sound bite” phrases that have no real meaning; use a single word instead of a phrase whenever possible.
+    Avoid clichés, colloquial expressions, and slang.
+    Use second person (you) pronouns carefully and sparingly.
+    Avoid “ad speak” — don’t sound like you are “selling” something; use objective, measurable descriptors.
+
+If your document incorporates sources, you will want to do an additional “pass” to make sure that all sources are cited properly and in chronological order in the body text, and that they all cross-reference to your list of references at the end of the document. 

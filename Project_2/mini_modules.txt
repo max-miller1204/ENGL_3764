@@ -1,0 +1,173 @@
+P2:Document Design: CRAP Strategies
+
+In her popular design guide, The Non-Designer’s Design Book
+
+Links to an external site., Robin Williams provides writers and designers of any documents for public consumption -- from menus to brochures to posters -- with an easy-to-remember acronym for the key design principles of
+
+Contrast
+Repetition
+Alignment
+Proximity
+
+Did you catch that? If you can remember CRAP, then you will remember the four main elements of good design. These different principles don't work alone, however; instead, they work together to help a document succeed.
+
+Contrast
+
+Contrast refers to the differences between elements of your design, and the best contrasts are strikingly different ones. (Otherwise, they will simply look like mistakes!) For our purposes, when you think of contrast in your document, look at heading styles and figure-ground.
+
+
+Heading Styles
+
+Headings should look strikingly different from each other and from the surrounding text. Your main heading should be the largest; your first body heading, a bit smaller; second body, a bit smaller yet; and so on.
+
+None of them should look like the actual body text. Use capitalization, bold, bold italic, and/or color to differentiate them.
+
+Here’s just one example of a set of headings, with text:
+
+Main Heading (Title)
+First-Level Body Heading
+Second-Level Heading
+Primary Body Text
+Illustration Caption
+
+Notice how the main heading (title) is the largest and how all subheadings grow smaller in size, but that none are the same size as the primary body text. The caption text is smallest of all.
+
+These rules are good to keep in mind for documents like proposals, user documents, and reports, where you might use multiple levels of headings. But they also come into play with Figure #2 above, where contrasting heading styles make it easy to locate material.
+
+Figure-Ground
+
+Figure-ground refers to the ability of a viewer to perceive something in the foreground of a design as distinguishable from the background.
+
+In order to use your document, your reader must be able to read what’s written on it; in other words, the words and images (figure) must stand out from the background (ground). That means however much you like the idea of using watermarks or semi-transparent images as your background, you should think twice about it.
+
+Basically, the text (all of it) should look strikingly different from the background. Your best bet is to choose a traditional dark-on-light color scheme.
+
+Repetition
+
+While repetition in writing is not good, in design it’s excellent.
+
+Repetition of key components of a design -- colors, fonts, headings styles, and visual elements like logos, for example -- help unify a document for the user, even if that document is just a single page in length. Example #2 above repeats a number of things: font styles, colors, indenting. These repeated styles create a pattern for your reader to follow.
+
+Notice how in the design below, which was created for the Pamplin College of Business, the key colors of orange, light blue, gray, and white are repeated throughout. The result is a unified design.
+
+representative infographic
+
+Repetition is especially important in longer documents, such as a report. If you make sure to repeat heading sizes and styles, for example, your reader will be able to tell at a glance "This is a subsection" or "This is a main section."
+
+Alignment
+
+In general, the different components of a design -- headings, images, text -- should be arranged in a straight line both horizontally and vertically. That is, the left edges should align, the tops should align, etc. In addition to making the layout seem clean and “neat,” alignment also helps readers use a document effectively: bulleted lists are set off from surrounding text and aligned within themselves, blocks of text indented together suggest a hierarchy of value, etc.
+
+The same image that shows good repetition of color (above) also shows how good alignment makes for a clean, easy-to-scan design. Another VT design, this one for the Peer Career Advisor Program, shows how poor alignment can weaken a design and make reading difficult:
+
+Representative flyer
+In this design, notice how neither the headings "Qualifications" and "Responsibilities" nor the bullet lists align with each other along the left. The result is not pretty.
+
+Interestingly, in her book, Williams suggests that one of the most boring and unfriendly methods of alignment is one we actually use quite often: centering text. Why is it bad? If you center all of the text on a poster or a page, you’re making the eyes of the reader bounce back and forth quickly from line to line; there is no hard line on the left or right to provide direction. Centering text also de-emphasizes hierarchy, which makes the reader’s job of distinguishing key material very difficult.
+
+If you are going to “misalign” something, do it deliberately and do it in a really obvious way (so your viewer knows you didn’t just mess up). Many good designs play with the concept of alignment, but in general they will do so with only one or two key elements, like titles. If you misalign everything for the sake of “design,” you’re totally doing it wrong.
+
+
+Proximity
+
+When you follow the rule of proximity, you’re simply putting material closely together -- grouping it -- because it belongs together. Each grouping of material suggests a relationship within the document.
+
+Look for distinct groups of material within your text and make sure that you are leaving enough space above and below each group. Check out the Peer Career Advisor Program poster. How many distinct groups of text do you see? There are four: (1) an intro paragraph, (2) a Qualifications section, (3) A Responsibilities section, and (4) a deadline section. However, they are crammed so closely together that it's not easy to differentiate between them. Use white space -- even something as simple as a line break -- to distinguish groups for your reader.
+
+Proximity also comes into play with placement of headings, which should be closer to their text and farther away from preceding sections. Check out, for example, how the headings on this page are closer to the text beneath them and a bit farther away from the end of the preceding section. That's proximity in action.
+
+Visuals, too, should be placed as close as possible to their in-text references. If you are producing a report about the VT Duck Pond, for example, and in your text you refer to the fact that Canada geese can often be found at the pond, you'd want to place a photo of those geese close to where you mention them.
+
+Contrast, repetition, alignment, and proximity form the foundation of all good designs. However, there are more things to consider, like color, typography, and formatting.
+
+P2:Document Design: More Design Strategies
+
+Although contrast, repetition, alignment, and proximity form the foundation for all good designs, there are other principles you should be aware of. Color, typography, white space, chunking, and lists all help make your documents clean and user-friendly.
+
+Color
+
+Color can be a good thing in design, but in technical writing documents, generally the less, the better.
+
+Used wisely, color can provide a focal point to draw the eye. Additionally, because it possesses personality, it can (and should) be used to convey or enhance the overall message of the document.
+
+When you add color to your design, consider some essential facts about it:
+
+    Less is more. You don’t have to select numerous colors; you can, in fact, use a monochromatic color scheme (shades or tints of a single color), which can be very dramatic.
+    Black, gray, and white are colors, too. Very often, the constraints of printing require black and white.
+    Warm colors stimulate the viewer and in a design appear more active or have more “pop.” Such colors include reds, oranges, and yellows.
+    Cool colors calm or relax the viewer and in a design appear to recede. Such colors include blues, greens, and violets.
+    Neutral or near-neutral colors very often serve as the backgrounds in designs. Such colors are black, grays, and white (neutral) and browns and tans (near-neutrals).
+
+When you use color, remember that two of the most essential design rules also come into play:
+
+    Contrast: light on dark or dark on light; colors that stand out from each other to provide focal points
+    Repetition: repeated colors (or variations of a single color) unify a design
+
+Typography
+
+Just as with color, the right typography can convey meaning or enhance the message of a document, primarily because fonts, too, possess personality. Your fonts should be readable and appropriate for the situation.
+
+In general, you need to know just about the two main font styles: serif and sans-serif.
+
+Serif illustration
+
+Notice how the serif font has strokes or "feet" at the bottoms and tops of the letters (circled in red). Serif fonts are considered more conservative and elegant. Sans-serif (literally, without serif) fonts are more clean and modern.
+
+In The Non-Designer's Design Book, Williams tells us that there are three types of font matches:
+
+    Concordant: This match happens when you use just one font throughout your document, but you vary its style and size accordingly. This is a good match.
+    Contrasting: This match describes your use of two fonts in a document, like Arial for all headings and Times New Roman for all blocks of text. If you select contrasting fonts, you should use sans-serif fonts for headings and serif ones for blocks of text. This is a good match.
+    Conflicting: This match occurs when you mix two serif or two sans-serif or two decorative fonts together. This is a bad match that you should avoid.
+
+Here are some general rules:
+
+    In general, in a print document, blocks of text should be set up using serif fonts, like Times New Roman and Cambria. Studies have proven that serif fonts improve readability. You can use sans-serif fonts for headings.
+    For online documents, use sans-serif fonts. Studies have shown they are easier to read online.
+    In a single document, stick to a single font for everything or to use a maximum of two.
+
+White Space
+
+White space -- basically, areas of a document that are free of text and images -- is not a mistake but rather a technique for improving usability.
+
+A document that provides ample white space at the margins, around headings, between paragraphs, and in other places will be easier for your reader to digest. The technique might even help convince your reader to read what you have written.
+
+When you create your documents, consider how white space impacts these factors:
+
+    Margins: Unless otherwise instructed, plan on 1" margins for your documents. Don't try to cram more text onto a page -- like your resume, for example -- by reducing margin sizes dramatically (ex: .75 or .5). The white space created by healthy margins increases readability.
+    Headings: The principle of proximity says that you should group things closer together if they belong together. By the same token, things that don't belong together should be a bit farther apart. If you can, create an additional blank line above headings, a trick that separates them a bit more from the preceding section while keeping them closer to the section to which they belong.
+    Paragraphs: Since technical writing documents are traditionally single spaced, you can either (a) indent paragraphs or (b) double space between them. The latter is preferred because it leaves a blank line between paragraphs, literally a visual break. (Note: Never indent and double space between paragraphs.)
+    Text and Images: If you wrap text around figures or tables in your document, make sure to leave space between the sides of the object and your text. Text should not bump up against the sides of images.
+    Indenting Lists and Subsections: Have you ever wondered why, when you create a list in Microsoft Word, the program automatically indents it a few spaces? That's because a list should be set off visually from the surrounding text, with indenting and blank lines above and below it. Indenting tells the reader, "Hey, this is something different that you need to pay attention to." Indenting lists and subsections of a larger section visually draw the reader's attention.
+
+Chunking
+
+Chunking is the technique of breaking up long paragraphs into shorter ones. It fools the reader's eye into thinking there is less material to digest and therefore makes the job of reading easier.
+
+Here's a visual example:
+
+Paragraph breaks
+
+Which of these two examples would you prefer to the read: the one at left or at right? Although they say the same thing, due to chunking, the one at right should look easier to read, a fact that makes reading it more likely.
+
+When you prepare a proposal, report, or even a longer letter, shorter paragraphs are recommended. Breaking down complex material into smaller chunks simplifies the process of reading and comprehension.
+
+Lists
+
+We are conditioned to write in paragraphs, but in technical writing, you should list some material rather than paragraph it. Lists not only improve the visual aesthetics of a document, but also increase readability. In user documents, for example, they are vital.
+
+Here is a set of instructions set up in paragraph form:
+
+Apply a thin bead of wood glue to side piece B, as shown in Figure 3. Connect side piece B to back piece A by inserting four screws in the pre-drilled holes, shown in Figure 4. You might need assistance with this step. Tighten the screws, but do not over tighten them. Apply a thin bead of wood glue to side piece C, as shown in Figure 3. Connect side piece C to back piece A by inserting four screws in the pre-drilled holes, as shown in Figure 4. Set this part of the desk aside to dry completely (at least 6 hours).
+
+Did you find it difficult to distinguish one direction from the next? If so, then you can understand why lists are important, particularly to such technical writing documents as instructions. Here is that set of instructions broken down into a list:
+
+    Apply a thin bead of wood glue to side piece B, as shown in Figure 3.
+    Connect side piece B to back piece A by inserting four screws in the pre-drilled holes, shown in Figure 4. You might need assistance with this step.
+    Tighten the screws, but do not over tighten them.
+    Apply a thin bead of wood glue to side piece C, as shown in Figure 3.
+    Connect side piece C to back piece A by inserting four screws in the pre-drilled holes, as shown in Figure 4.
+    Set this part of the desk aside to dry completely (at least 6 hours).
+
+Remember that not all lists are numbered. Number them if sequence is crucial. Otherwise, use bullets.
+
+Hopefully, these pages have given you some insight into how design impacts the technical writing documents you will produce in this course. Apply the principles to ensure that your products will be reader centered and easy to use.

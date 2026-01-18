@@ -1,0 +1,116 @@
+1
+How to Use Git to Track and Save Your Code
+A Beginner’s Guide for Computer Science Students
+Introduction
+Git is a version control system that helps you track changes to your code over time. Instead of
+manually saving multiple copies of a project (like final_v2_REALFINAL), Git lets you record
+clean, meaningful checkpoints called commits. These commits make it easy to recover older
+versions of your work, experiment safely, and collaborate with others.
+This guide is written for first and second-year college students who are new to Git and may be
+unfamiliar with command-line tools. By the end of this document, you will be able to initialize a
+Git repository, track file changes, and save your work using commits, all from the terminal.
+Materials Needed
+Before you begin, make sure you have the following:
+• A laptop or desktop computer (Windows, macOS, or Linux)
+• Git installed on your system
+• A terminal or command prompt
+o macOS/Linux: Terminal
+o Windows: Git Bash
+• A folder containing at least one file (such as a simple .txt or .py file)
+Directions: Using Git to Track a Project
+Part 1: Set Up Git
+1. Open your terminal or command prompt.
+This is where you will type Git commands.
+2. Verify that Git is installed by typing:
+git --version
+If Git is installed, you will see a version number.
+3. Navigate to your project folder using the cd command.
+Example: cd Documents/my-project
+
+Jenna Zan
+orienting introduction; you make the purpose of the tool/directions, contexts for use, and target audience clear; I also like how you highlight the central features/characteristics of Git (background context)
+
+    Jenna Zan
+    excellent use of formatting makes this guide easy to navigate (bolding, headers/sub-headers, bulleted and numbered lists, etc.)
+
+2
+4. Initialize a Git repository by typing:
+git init
+This creates a hidden .git folder that Git uses to track changes.
+Part 2: Check File Status
+5. Check the current status of your project by typing:
+git status
+Git will list files that are untracked or modified.
+6. Notice untracked files.
+These are files Git sees but is not yet tracking.
+7. Open and edit one of your files (for example, add a line of text), then save it.
+Part 3: Stage Changes
+8. Stage a single file by typing:
+git add filename
+This tells Git you want to include the file in the next commit.
+9. Or stage all changes at once by typing:
+git add .
+10. Run git status again to confirm files are staged.
+Staged files appear in green.
+
+Jenna Zan
+illustrative use of visuals throughout; consider adding captions to further contextualize the visuals with the specific steps outlined; you also might find a way to maximize size without losing clarity/legibility and ensure all visuals are sized the same (for a more streamlined design)
+
+    Jenna Zan
+    I appreciate how you break your instructions into key parts. which makes this an easy-to-reference guide 
+
+3
+Part 4: Commit Your Work
+11. Create a commit by typing:
+git commit -m "Add initial project files"
+12. Write clear commit messages.
+A good message briefly explains what changed.
+13. Confirm the commit succeeded by checking the output message Git provides.
+Part 5: Review History
+14. View your project’s commit history by typing:
+git log
+This shows a list of commits, authors, and timestamps.
+4
+Part 6: Repeat the Workflow
+15. Continue editing your files as you work on your project.
+16. Repeat the cycle:
+o git status
+o git add
+o git commit
+17. Commit often.
+Small, frequent commits make mistakes easier to fix and progress easier to track.
+Next Steps: Connecting Your Project to GitHub
+This section explains how to upload your local Git repository to GitHub so your work is backed
+up online and ready for collaboration.
+Part 7: Create a GitHub Repository
+18. Log in to your GitHub account using a web browser.
+19. Click the New repository button.
+20. Enter a repository name that matches your project.
+21. Leave Initialize with README unchecked.
+22. Click Create repository.
+
+Jenna Zan
+again, I applaud your organizational approach; you are able to create a structure that accommodates complex information in an easy-to-discern fashion; noting the purpose of this section here is also helpful
+
+5
+Part 8: Connect Git to GitHub
+23. Copy the repository’s HTTPS URL from GitHub.
+24. Return to your terminal and add the remote repository by typing:
+git remote add origin [Put the URL Here (no brackets)]
+25. Verify the connection by typing:
+git remote -v
+6
+Part 9: Push Your Code to GitHub
+26. Upload your commits to GitHub by typing:
+git push -u origin main
+27. Refresh the GitHub page in your browser to confirm your files appear online.
+7
+Conclusion
+You have successfully initialized a Git repository, tracked file changes, committed your work,
+and connected your project to GitHub. These skills form the foundation of professional software
+development workflows and will be used throughout your computer science coursework and
+future career.
+With continued practice, Git will become a reliable tool that protects your work, supports
+collaboration, and improves your confidence as a developer.
+
+[There are images weaved in showing my steps but dont show up since its a .txt file]

@@ -1,0 +1,22 @@
+To: Professor Zan
+From: Max Miller
+Date: January 6, 2026
+Subject: Audience Analysis Memo
+For this assignment, I plan to write an instructional document for first and second year college
+students who are new to version control and learning how to use Git for the first time. This
+audience consists primarily of people new to Computer Science who may have general computer
+literacy but limited experience with command line tools or collaborative software development
+environments.
+I chose this audience because Git is required across many different Computer Science careers,
+yet many students encounter it with little formal instruction and experience frustration early on.
+To meet this audience’s needs, my instructional document will prioritize clarity, accessibility,
+and confidence building. I will use a clean, professional layout with clear headings, numbered
+steps, and frequent white space to prevent cognitive overload. Screenshots and simple diagrams
+will be included to visually reinforce each step, especially when introducing abstract concepts
+such as repositories, staging, and commits. The diction will be straightforward and
+conversational but still professional, avoiding unnecessary words and defining technical terms
+when they are introduced. Examples will be concrete and focused, such as showing how a single
+command changes the state of a file, so readers can immediately connect concepts to actions.
+Please let me know if this audience selection is acceptable or if you would recommend
+adjustments to better align with the goals of this project. You can contact me by email at
+maxmiller@vt.edu if you would like to discuss this further.

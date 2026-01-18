@@ -1,0 +1,31 @@
+Memo
+To: Professor Zan
+From: Max Miller, Student
+Date: December 30, 2025
+Re: Project One
+This project examines the main types of professional writing used in the field of software
+engineering. The goal is to better understand how context such as audience, purpose, medium,
+ethics, and design affects workplace communication. I chose software engineering as my career
+focus because it is the field I am most likely to pursue after graduation. I also chose it because
+writing plays an important role in the job, even though it is often seen as mainly technical or
+focused only on coding.
+In professional software engineering settings, writing is not separate from technical skill.
+Instead, it supports collaboration, documentation, decision-making, and accountability. Software
+engineers regularly write for different audiences, including other engineers, managers, clients,
+and end users. Much of this writing involves explaining complex technical information in clear
+and usable ways. Because of this, understanding audience and purpose is especially important.
+Research in technical communication shows that professionals spend a large amount of their time
+communicating rather than coding, especially as they move into more advanced roles.
+The purpose of this project is to identify and analyze five common writing genres in
+software engineering. These genres include technical documentation, internal memos, bug
+reports, design specifications, and user documentation. The table on the second page gives a brief
+overview of these writing types. The longer sections that follow explain each genre in more
+detail. Together, the table and analyses show how writing in software engineering changes
+depending on audience, timeframe, medium, ethical responsibility, and design needs.
+One challenge in completing this project was narrowing down which genres to include.
+Software engineers write many different kinds of documents across tools such as ticket systems,
+shared documentation platforms, and version control environments. I chose genres that are both
+common and clearly different in purpose and audience. Another important consideration was
+ethics, especially clarity, accuracy, and responsible presentation of information. The sources
+emphasize that ethical technical communication is not only about avoiding false information. It
+is also about making sure readers can understand and use the information provided.

@@ -1,0 +1,534 @@
+PROFESSIONAL STYLE
+
+In the previous chapter, we defined technical writing as a “transactional” and primarily “problem-solving” genre and described some of the key conventions and considerations technical writers must keep in mind. In this chapter, we will look more deeply into the style of writing expected of this genre.
+
+Chapter 2 Learning Objectives
+
+2.1 Reader-Centered Writing: Understand how to take a reader-centred approach (rather than a writer-centred one) that focuses on knowing your audience and writing specifically to meet their needs.
+
+2.2 Communicating with Precision: Review and practice techniques to make your writing more precise and concise.
+
+2.3 Writing to Persuade: Understand how to use rhetoric in a professional context, avoiding logical fallacies and inappropriate marketing language.
+
+2.4 The Importance of Verbs: Recognize how to choose strong verbs as the “engines” that drive efficient and effective sentences; revise passages to improve concision and flow.
+
+For review of grammar basics, see Appendix E: Sentence Structure and Appendix F: Punctuation Rules.
+
+To start off, complete the exercise below.
+
+EXERCISE 2.1 Describe some differences between writing for school vs. writing for work
+	Writing for School 	Writing for Work
+Purpose 		
+Audience 		
+Content 		
+Document Life Span 		
+Liability 		
+Format & Design Elements 		
+Writing Style 		
+
+What key differences do you note between the two writing contexts? What do you think accounts for those differences?
+
+ 2.1 KEY CONCEPT: Reader-Centred Writing
+
+Writing can be conceptualized as writer-centred or reader-centred. Things like diaries and journals are primarily writer-centred, in that they are written for the benefit of the writer. Your schoolwork may also have been somewhat writer-centred, in that often your goal was to “show what you know” and thereby “get a good grade.” Technical communications require that you shift this mindset and write for the benefit of your reader—or design the content and structure of your communication for your “user.” This mindset should be informed by an understanding of your audience.  Use these guidelines and ask yourself the following questions:
+
+    Who is my target audience? Are they internal or external readers? Upstream, downstream or lateral from you? Do I have multiple readers?
+    What is their perspectives on the topic, on me, and on the document I will write? What are they expecting to do with the document? What is the document meant to accomplish? Why has it been requested? What is my role and relationship to my readers? What does the reader need to know? Already know? What does my reader NOT need to have explained?
+    What is my goal or purpose in writing to these readers? What am I trying to communicate? What do I want them to do as a result of reading this document? How can I plan the content to meet my readers’ needs?
+    What is my reader’s goal? Why does this audience want or need to read this document?
+
+Getting a clear understanding of your audience is important in communicating effectively. It also enables you to imagine your audience as you write and revise. Keep asking yourself whether what you have said would be clear to your audience. How could you say it better?
+
+EXERCISE 2.2 Audience analysis
+
+Choose one of the topics below. Then perform an audience analysis, using the questions above to gain an understanding of the needs of different audiences. Write a profile of your intended reader(s) and consider what sort of information they will need and why?
+
+    You have been asked to write a report on Maintaining Internet Privacy for
+    a) A new internet user who just signed up for internet service
+    b) A start up e-commerce website developer
+    Prepare a document on Food-born Diseases for
+    a) Restaurant workers (servers and kitchen staff)
+    b) For a health inspector training course
+    Provide information on a proposed New Bus Shelter Design to
+    a) Mayor’s office
+    b) Contractor
+    c) Newspaper reporter writing an article on the issue
+
+Professional Tone
+
+“Tone” refers to the attitude that a document conveys towards the topic and/or the reader. You have likely read something that sounded angry, or optimistic, or humorous, or cynical, or enthusiastic. These words characterize the tone.  Technical communication tends to avoid displaying an obvious emotion, and instead strives for a neutral tone.
+
+Tone is created through word choice (diction), word order (syntax), sentence construction, and viewpoint. Consider a piece of academic writing that you may have read. It creates a formal tone through its use of specialized terminology, sophisticated vocabulary, complex sentence structures, and third person voice. This style suits the genre because it is directed at experts and scholars in the field, and seeks to convey complex information densely and objectively, with an emphasis on reason, logic, and evidence.
+
+Now consider a piece of business writing that you may have read. The tone may be sightly less formal but not colloquial. The language is direct and plain, and the sentences are shorter and more straightforward. It may make use of the second person (“you”). This style suits business writing because it is directed at colleagues, management, or clients who are seeking information clearly and quickly and who may need to take action on it.
+Writing Constructively
+
+Striking the appropriate tone involves understanding your purpose, context, and audience. It also involves an understanding that workplaces are often hierarchical, and that cooperation and teamwork are required. Therefore, it is important to consider how you want your reader to feel, and what may make your reader feel that way. Your goal is to write constructively, which means to use positive phrasing to convey your message to your reader. Table 2.1.1 illustrates the differences between destructive/negative and constructive/positive feelings the reader may experience as a result of the tone used in a document.
+TABLE 2.1.1 Differences between destructive/negative and constructive/positive Negative 	Constructive
+misunderstood 	understood
+outraged 	conciliatory
+disgusted 	pleased
+guilty 	capable
+belittled 	empowered
+patronized 	respected
+defensive 	proud
+chastised 	valued
+humiliated 	honoured
+excluded 	a sense of belonging
+resentment 	contentment
+
+Considering how your reader may feel after reading your document is an important part of revision. Did your tone come across like you hoped it would? Could it be misconstrued? Often this is where peer reviewing can be helpful. Asking a colleague to review your document before sending it off to its intended audience is a common professional practice.
+
+Sometimes, you will need to communicate information that is unpleasant, such as delivering bad news or rejecting a request. Communicating constructively is possible—and arguably even more important—in these situations. Regardless of message, how can you ensure you are communicating constructively?
+
+    Adopt an adult-to-adult approach: that is to say, avoid talking down to your reader in a patronizing tone, and likewise avoid sounding petulant or unwilling to take responsibility. Aim to communicate respectfully, responsibly, confidently, and cooperatively — as one responsible adult to another.
+    Be courteous:  focus on the reader as much as possible. Use “you” unless it results in blaming (one effective use of passive verbs is to avoid assigning blame:  “mistakes were made”). Use traditionally accepted forms of courtesy and politeness. Use gender-neutral phrasing and plural forms, unless you are referring to a specific person and you know their gender.
+    Focus on the positive:  emphasize what you can do rather than what you can’t. Try to avoid negative wording and phrasing (no, not, never, none, isn’t, can’t, don’t, etc.). Focus on what can be improved.
+    Be genuine:  apologize if you have made a mistake. Take responsibility and promise to do better. Be authentic in your expression. Avoid sounding like marketing material (ad-speak). Make reasonable claims that can be backed with evidence.
+
+Consider the following perspectives:
+Writer-Centred (I, we) 	Reader-Centred (you)
+If I can answer any questions, I’ll be happy to do so. 	If you have any questions, please ask.
+We shipped the order this morning. 	Your order was shipped this morning.
+I’m happy to report that … 	You’ll be glad to know that …
+Negative Phrasing 	Constructive Phrasing
+We cannot process your claim because the necessary forms have not been completed 	Your claim can be processed as soon as we receive the necessary forms
+We do not take phone calls after 3:00pm on Fridays 	You try …
+We closed your case because we never received the information requested in our letter of April … 	
+
+EXERCISE 2.3 Revise an email for appropriate tone
+
+A colleague has asked you to review his email before sending. What revisions to content, tone, and style would you suggest?
+
+From:        Jake Burns
+To:            J. Parsons, Project Co-ordinator
+Date:        12 December 2015
+Subject:   Two Problems
+
+ 
+
+Hi Ms. P
+
+Say, we may need to increase the budget on this project by $12,000. Sam screwed up when he calculated material costs. Now we don’t have enough budgeted to add the additional G3 servers with the 36GB 15k hot pluggable hard drives. I know you don’t know what all that means, but trust me. WE NEED THOSE SERVER UPGRADES!!!
+
+Also, I would like to talk about getting my office moved closer to the rest of the IT department. All the running back and forth is disturbing other employees. I am so far away from everyone that I figure I must need to change deodorant or something. ; )
+
+JB
+
+EXERCISE 2.4 Revise for constructive tone
+
+How do you think the following memo will make the recipients feel? How would you revise the following memo to more constructively address the problem?
+
+From:     Ann Onymous
+To:          All Employees
+Date:       Feb. 3, 2011
+Subject:   Littering
+
+ 
+
+For some time now, smoking has been strictly prohibited within five metres of the Main Building entrance. Do NOT smoke anywhere near the doors!
+
+Some of you still insist on smoking and have been doing so inside this area. As a result, the areas near the rear exit and around the picnic tables are constantly littered with smoking-related debris (filter tips, half-smoked cigarettes, empty lighters, etc.), creating an eyesore and making more work for my staff, who have to keep cleaning up this mess.
+
+Starting Monday, sand buckets will be provided outside the read doors and in the picnic area. Use them!
+
+ 2.2 Communicating with Precision
+
+So far we have discussed the importance of writing with the reader in mind; of striking the right tone for your audience, message, and purpose; of writing constructively; and of writing persuasively. Now we move onto the actual writing itself.  Two key characteristics of professional technical communication are that it is precise and concise. This precision and concision must be evident at all levels, from the overall document, to paragraphing, to sentence structure to word choice, and even to punctuation. Every word or phrase should have a distinct and useful purpose.  If it doesn’t, cut it or revise.
+The 7 Cs of Professional Writing
+
+The 7 C’s are simply seven words that begin with C that characterize strong professional style. Applying the 7 C’s of professional communication will result in writing that is
+
+    Clear
+    Coherent
+    Concise
+    Concrete
+    Correct
+    Complete
+    Courteous.
+
+CLEAR writing involves knowing what you want to say before you say it because often a lack of clarity comes from unclear thinking or poor planning; this, unfortunately, leads to confused or annoyed readers. Clear writing conveys the purpose of the document immediately to the reader; it matches vocabulary to the audience, avoiding jargon and unnecessary technical or obscure language while at the same time being precise. In clarifying your ideas, ensure that each sentence conveys one idea, and that each paragraph thoroughly develops one unified concept.
+
+COHERENT writing ensures that the reader can easily follow your ideas and your train of thought. One idea should lead logically into the next through the use of transitional words and phrases, structural markers, planned repetition, sentences with clear subjects, headings that are clear, and effective and parallel lists. Writing that lacks coherence often sounds “choppy” and ideas seem disconnected or incomplete. Coherently connecting ideas is like building bridges between islands of thought so the reader can easily move from one idea to the next.
+
+CONCISE writing uses the least words possible to convey the most meaning while still maintaining clarity. Avoid unnecessary padding, awkward phrasing, overuse of “to be” forms (is, are, was, were, am, be, being), long preposition strings, vagueness, unnecessary repetition and redundancy. Use active verbs whenever possible, and take the time to choose a single word rather than a long phrase or cliched expression. Think of your word count like a budget; be cost effective by making sure every word you choose does effective work for you.  Cut a word, save a buck! As William Zinsser asserts, “the secret of good writing is to strip every sentence to its cleanest components.”[1]
+
+CONCRETE writing involves using specific, precise language to paint a picture for your readers so that they can more easily understand your ideas. If you have to explain an abstract concept or idea, try to use examples, analogies, and precise language to illustrate it. Use measurable descriptors whenever possible; avoid vague terms like “big” or “good.” Try to get your readers to “see” your ideas by using specific terms and descriptions.
+
+CORRECT writing uses standard English punctuation, sentence structure, usage, and grammar. Being correct also means providing accurate information, as well as using the right document type and form for the task.
+
+COMPLETE writing includes all requested information and answers all relevant questions. The more concrete and specific you are, the more likely your document will be complete as well. Review your checklist of specifications before submitting your document to its intended reader.
+
+COURTEOUS writing entails designing a reader-friendly, easy-to-read document; using tactful language and appropriate modes of addressing the audience; and avoiding potentially offensive terminology, usage, and tone. As we have discussed in an early section, without courtesy you cannot be constructive.
+
+In some cases, some of these might come into conflict: what if being too concise results in a tone that sounds terse, or an idea that seems incomplete? Figure 2.2.1 illustrates one method of putting all the 7Cs together.
+An ordered list of all the 7Cs with summarized tips for each one. Image description available.
+Figure 2.2.1 Putting all the 7Cs together [2] [Image description]
+
+Be mindful of the tradeoffs, and always give priority to being clear: writing that lacks clarity cannot be understood and therefore cannot achieve its purpose. Writing that adheres to the 7 C’s helps to establish your credibility as a technical professional.
+
+EXERCISE 2.5 Revise for clarity
+
+Remember the librarian’s “garbled memo” from the Case Studies in Chapter 1.4? Try revising it so that it adheres to the 7 Cs; make it clear, coherent, concrete and concise, while also being complete, courteous and correct.
+
+MEMO
+
+When workloads increase to a level requiring hours in excess of an employee’s regular duty assignment, and when such work is estimated to require a full shift of eight (8) hours or more on two (2) or more consecutive days, even though unscheduled days intervene, an employee’s tour of duty shall be altered so as to include the hours when such work must be done, unless an adverse impact would result from such employee’s absence from his previously scheduled assignment.
+Sentence Variety and Length
+
+While variety makes for interesting writing, too much of it can also reduce clarity and precision. Technical writing tends to use simple sentence structures more often than the other types. That said, simple does not necessarily mean “simplistic,” short, or lacking in density. Remember that in grammatical terms, simple just means that it has one main clause (one subject and one predicate). You can still convey quite a bit of concrete information in a simple sentence.
+
+The other consideration for precise writing is length. Your sentences should vary in length just as they can vary in type. However, you want to avoid having too many long sentences because they take longer to read and are often more complex. That is appropriate in academic writing but less so in technical writing. The goal is to aim for an average of around 20 to 30 words per sentence. Reserve the short sentences for main points and use longer sentences for supporting points that clarify or explain cause and effect relationships. If you feel the sentence is too long, break it into two sentences. You do not want your reader to have to read a sentence twice to understand it. If you make compound or complex sentences, ensure that you use appropriate coordinating or subordinating strategies to make the relationship between clauses perfectly clear. See Appendix E to review specific information on simple, compound, and complex sentence structures.
+Precise Wording
+
+Technical writing is precise writing. Vague, overly general, hyperbolic or subjective/ambiguous terms are simply not appropriate in this genre. You do not want to choose words and phrasing that could be interpreted in more than one way. For example, if you asked someone to define what makes a “good dog,” you might get responses like “obedient, effective hunter/retriever, well-behaved, affectionate, loyal, therapeutic, goofy” and “all dogs are good!” Choose words that most precisely, concisely, and accurately convey the idea you want to convey. Below are some guidelines and examples to follow for using precise wording.
+1. Replace abstract nouns with verbs.
+
+Verbs, more than nouns, help convey ideas concisely, so where possible, avoid using nouns derived from verbs. Often these abstract nouns end in –tion and –ment. See examples in the following chart.
+Abstract Noun 	Verb
+acquisition 	acquire
+analysis 	analyze
+recommendation 	recommend
+observation 	observe
+application 	apply
+confirmation 	confirm
+development 	develop
+ability 	able, can
+assessment 	assess
+2. Prefer short words to long words and phrases.
+
+The goal is to communicate directly and plainly so use short, direct words whenever possible. In other words, don’t use long words or phrases when short ones will do. Write to express, not impress.
+Long 	Short
+cognizant; be cognizant of 	aware, know
+commence; commencement 	begin, beginning
+utilize; utilization 	use (v), use (n)
+inquire; make an inquiry 	ask
+finalize; finalization 	complete, end
+afford an opportunity to 	permit, allow
+at this point in time 	now, currently
+due to the fact that 	because, due to
+has the ability to 	can
+3. Avoid clichés.
+
+Clichés are expressions that you have probably heard and used hundreds of times. They are over-used expressions that have largely lost their meaning and impact.
+Clichés 	Alternatives
+as plain as day 	plainly, obvious, clear
+ballpark figure 	about, approximately
+few and far between 	rare, infrequent
+needless to say 	of course, obviously
+last but not least 	finally, lastly
+as far as ___ is concerned 	?
+4. Avoid cluttered constructions.
+
+This category includes redundancies, repetitions, and “there is/are” and “it is” constructions.
+Redundancies
+combine/join together 	fill completely 	unite as one
+finish entirely 	refer/return/revert back to 	emphasize/stress strongly
+examine (closely) 	suddenly interrupt 	better/further enhance
+eventually evolve over time 	strictly forbid 	rely/depend heavily
+plan ahead 	harshly condemn 	protest against
+completely surround on all sides 	estimate/approximate roughly 	gather/assemble together
+clearly  articulate 	carefully consider 	successfully prove
+future plan 	mutual agreement 	years of age
+in actual fact 	positive benefits 	end result/product
+5. Use accurate wording.
+
+Sometimes this requires more words instead of fewer, so do not sacrifice clarity for concision. Make sure your words convey the meaning you intend. Avoid using words that have several possible meanings; do not leave room for ambiguity or alternate interpretations of your ideas. Keep in mind that readers of technical writing tend to choose literal meanings, so avoid figurative language that might be confusing (for example, using the word “decent” to describe something you like or think is good). Separate facts from opinions by using phrases like “we recommend,” “we believe,” or “in our opinion.” Use consistent terminology rather than looking for synonyms that may be less precise.
+
+Qualify statements that need qualifying, especially if there is possibility for misinterpretation. Do not overstate through the use of absolutes and intensifiers.  Avoid overusing intensifiers like “extremely,” and avoid absolutes like “never, always, all, none” as these are almost never accurate. Remember Obiwan Kenobi’s warning:
+
+    “Only a Sith deals in absolutes.”[3]
+
+We tend to overuse qualifiers and intensifiers, so below are some that you should be aware of and consider whether you are using them effectively.
+Overused Intensifiers
+absolutely 	actually 	assuredly 	certainly 	clearly 	completely
+considerably 	definitely 	effectively 	extremely 	fundamentally 	drastically
+highly 	in fact 	incredibly 	inevitably 	indeed 	interestingly
+markedly 	naturally 	of course 	particularly 	significantly 	surely
+totally 	utterly 	very 	really 	remarkably 	tremendously
+Overused Qualifiers
+apparently 	arguably 	basically 	essentially 	generally 	hopefully
+in effect 	in general 	kind of 	overall 	perhaps 	quite
+rather 	relatively 	seemingly 	somewhat 	sort of 	virtually
+
+For a comprehensive list of words and phrases that should be used with caution, see Kim Blank’s “Wordiness, Wordiness, Wordiness List.” [4]
+6. Prefer the active voice.
+
+The active voice emphasizes the person/thing doing the action in a sentence. For example, The outfielder throws the ball. The subject, “outfielder” actively performs the action of the verb “throw.” The passive voice emphasizes the recipient of the action. In other words, something is being done to something by somebody: The ball was thrown (by the outfielder). Passive constructions are generally wordier and often leave out the person/thing doing the action.
+Active 	Passive
+S →V →O 	S ←V ←O
+Subject → actively does the action of the verb → to the object of the sentence 	Subject ← passively receives the action of the verb ← from the object
+Subject → acts → on object 	Subject ← is acted upon ← by the object
+
+While the passive voice has a place—particularly if you want to emphasize the receiver of an action as the subject of the sentence, or the action itself, or you want to avoid using first person—its overuse results in writing that is wordy, vague, and stuffy. When possible, use the active voice to convey who or what performs the action of the verb.
+
+Precise writing encapsulates many of the 7 C’s; it is clear, concise, concrete, and correct. But it is also accurate and active. To write precisely and apply the 7 C’s, it is important to look critically at your sentences, perhaps in a way you may not have done before. You need to consider the design of those sentences, from the words to the phrases to the clauses, to ensure that you are communicating your message effectively.
+Image descriptions
+
+Figure 2.2.1 image description:
+
+A priority list of the 7 Cs.
+
+    Clear: Plan ahead! Know your purpose and convey your ideas in a unified manner.
+    Coherent: Organize your thoughts in a logical, structured progression.
+    Concise: Budget your words wisely; ensure your writing contains only what’s necessary.
+    Concrete: Use specific and precise language, use measurable descriptors and avoid vague language.
+    Correct: Adhere to proper grammar, punctuation, and document structure.
+    Complete: Give all the important information and answer all relevant questions.
+    Courteous: Format so that the document is easy to read. Use appropriate and tactful language.
+
+ 2 2.3 Writing To Persuade
+
+Sometimes, you may want to persuade your reader to take a particular action or position on an issue. To be effective, you should consider the following elements of persuasion, often referred to as Rhetorical Appeals. The ancient Greek words are ethos, pathos, logos, and kairos. These concepts are still critical in rhetoric studies today (see Figure 2.3.1):
+
+    Ethos – Appeal to Credibility/Authority: this element of persuasion involves establishing your credibility, expertise, or authority to be making the argument. What experience or expertise do you have? What knowledge or skills do you possess? What’s your role within the organization, and/or in relation to the reader? Why should the reader trust you as a reliable, knowledgeable, authoritative, and ethical source of information?
+    Pathos – Appeal to Emotion/Interest/Values: this element involves appealing to the emotions, values, and/or interests of the reader. How does your proposal benefit them? Why should they care about it? How does it relate to the goals of the organization? How can you build “common ground” with your reader? What will make your reader feel “good” about your project? How can you evoke emotions such as pride or outrage?
+    Logos – Appeal to Reason/Logic: this element involves grounding your argument in logic, reason, and evidence. What evidence supports your claims? On what facts and data is your reasoning based? Arguments grounded in reason and evidence are often considered the strongest. Government organizations and companies alike generally like to make “evidence-based decisions.”
+    Kairos – Appeal to Timeliness/Appropriateness:  using this appeal means being aware of what is appropriate and timely in a given rhetorical situation. Sometimes, a well-crafted argument can fail because it comes at the wrong time. Kairos involves knowing what is “in” or “hot” right now, what is an important topic or issue, and how best to discuss it; knowing when it is the “right time” to broach a topic or propose an idea; knowing how to use the appropriate tone, level of formality and decorum for the specific situation.
+
+Finding the appropriate blend of appeals is critical to making a successful argument; consider that when making your case, you often have to “win both hearts and minds”—so you’ll need to appeal to both emotions and logic, do whatever you can to show the reader that you are a trustworthy source of information, and present your argument at the most opportune time. In addition to these elements, you should also be mindful of the word choice and tone so that you are presenting a persuasive argument that is also constructive and conveys the appropriate tone for your intended audience, message, and purpose.
+Flow chart showing how to use appeals to logic, emotion, credibility, and timeliness to convine an audience
+Figure 2.3.1 Using the rhetorical appeals to convince an audience [Image description]
+Avoiding Ad-Speak
+
+“Ad-speak” refers to the kind of language often used in advertisements.  Its aim is to convince consumers to buy something, whether they need it or not, hopefully without thinking too much about it. Because we hear this kind of rhetoric all the time, it easily becomes habit to use it ourselves. We must break this habit when communicating in professional contexts.
+
+Ad-Speak tends to use strategies such as
+
+    Emotional manipulation
+    Logical fallacies
+    Hyperbole
+    Exaggeration or dishonesty
+    Vague claims
+    Incomplete or cherry-picked data
+    Biased viewpoints
+    Hired actors rather than professionals or experts as spokespeople.
+
+As a student in a professionalizing program learning the specialized skills and developing the sense of social obligation needed to become a trusted professional, you should avoid using “sensational” language characteristic of marketing languge. Instead, when trying to persuade your reader, make sure you use quantifiable, measurable descriptors and objective language in your writing. You cannot determine how many units of “excellence” something has, or its quantifiable amount of “awesomeness,” “fantastic-ness,” or “extraordinariness.” Describing something as “incredible” literally means it’s unbelievable.  So avoid using these kinds of words shown in Figure 2.3.2.
+awesome, wonderful, fantastic, outstanding, great, excellent, fabulous, ideal, shiny, marvellous, amazing, intense, tasty, decent
+Figure 2.3.2 Ad-Speak Word Cloud.
+
+Find measurable terms like “efficiency” (in time or energy use), “effectiveness” at fulfilling a specific task, measurable benefits and/or costs, or even “popularity” as measured by a survey.
+Communicating Ethically
+
+In professional writing, communicating ethically is critically important. Ethical communications involves communicating from a place of accountability, responsibility, integrity, and values. If you are communicating ethically, you are demonstrating respect for your reader, the organizations you work for and with, and the culture and context within which you work. You also foster fairness and trust through honesty. Failure to maintain integrity and ethics can result in consequences ranging from damage to reputation, loss of work, lawsuits, criminal charges, and even tragic loss of life.
+
+This is precisely why many professional associations have guidelines that govern the ethical behavior of their membership. Two such documents that may be relevant to you are the Faculty of Engineering’s “Standards for Professional Behavior” (.pdf) and the Association of Professional Engineers and Geoscientists of BC APEGBC Code-of-Ethics (.pdf). For example, take note of the portions of the APEGBC Code of Ethics that relate specifically to ethical communication.
+“Members and licensees shall act at all times with fairness, courtesy and good faith to their associates, employers, employees and clients, and with fidelity to the public needs. They shall uphold the values of truth, honesty and trustworthiness and safeguard human life and welfare and the environment…. Members and licencees shall:
+
+    Provide an opinion on a professional subject only when it is founded upon adequate knowledge and honest conviction;
+    Conduct themselves with fairness, courtesy and good faith towards clients, colleagues and others, give credit where it is due and accept, as well as give, honest and fair professional comment;
+    Present clearly to employers and clients the possible consequences if professional decisions or judgments are overruled or disregarded;
+    Extend public knowledge and appreciation of engineering and geoscience and protect the profession from misrepresentation and misunderstanding.”
+
+It is important to become familiar with these standards of practice, and to consider how they impact communication practices. Remember that you are communicating in a professional context, and that comes with responsibility.  Consider the different rhetorical situations diagrammed in Figure 2.3.3, one for a marketer and one for an engineer.
+Two Rhetorical triangles: one with the author as "Marketer," audience as "Consumer," and message as "Information about the product"; the other with the author as "Engineer, the audience as "clients, colleagues, etc)," and the message as "information about the design". There is some overlap between the two messages.
+Figure 2.3.3 Comparison of the rhetorical situation for a marketer vs. an engineer. [Image Description]
+
+Clearly, there may be some overlap, but there will also be significant differences based on the needs and expectations of the audience and the kind of message being delivered. We hear marketing language so often that it is easy to fall into the habit of using it, even when it’s not appropriate. Make sure you are not using “ad-speak” when trying to persuade in a professional context.
+Image descriptions
+
+Figure 2.3.1 image description:
+
+Use rhetorical appeals to convince your audience of a claim or recommendation you’ve made or a position you’ve taken. From there, you can support your claim using different types of appeals or address and refute opposing ideas.
+
+To support the claim, position, or recommendation, you can use different types of appeals:
+
+    Logical appeals: Use logical reasoning, supporting facts and statistics.
+    Emotional appeals: Appeal to sympathy, humour, shared values, evoke pride, anger, guilt, or outrage, etc.
+    Credibility appeals: Demonstrate that you are qualified, experienced, reliable, and an unbiased source of information.
+    Timing and Decorum.
+    Use a combination of appeals to win both “hearts and minds” as well as trust, and deliver your message at the time in the most effective way.
+
+When addressing and/or refuting opposing ideas, it’s okay to concede where appropriate. Conceding strengthens credibility appeal by making you seem fair-minded and unbiased. You may need to draw on credibility appeals to show that you are qualified, experienced, and a reliable, unbiased source of information.
+
+Supporting your position using different types of appeals and addressing opposing ideas will allow you to convince your audience.
+
+[Return to Figure 2.3.1]
+
+Figure 2.3.3 image description:
+
+When the marketer is the author, their audience is the consumer and their message is information about the product. When the engineer is the author, their audience could be a client or colleague, and their message is information about the design. There may be some overlap between the messages of the marketer and the engineer.
+
+ 2.4 The Importance of Verbs
+
+Much of the style advice given so far revolves around the importance of verbs. Think of your sentence as a machine, and the verb as the engine that makes the machine work. Like machines, sentences can function efficiently or inefficiently, and the use of a strong verb is one way to make them work effectively. Here are some key principles regarding the effective use of verbs in your sentences. While effective sentences may occasionally deviate from the suggestions in this list, try to follow these guidelines as often as possible:
+
+    Keep the subject and the verb close together; avoid separating them with words or phrases that could create confusion
+    Place the verb near the beginning of the sentence (and close to the subject)
+    Maintain a high verb/word ratio in your sentence
+    Prefer active verb constructions over passive ones
+    Avoid “to be” verbs (am, is, are, was, were, being, been, be)
+    Try to turn nominalizations (abstract nouns) back into verbs.
+
+Use the verb strength chart in Table 2.4.1 as a guide to “elevate” weaker verbs (or words with implied action) in a sentence to stronger forms.
+TABLE 2.4.1 Verb strength chart [Skip Table]
+Verb Forms 	Verb Strength 	Examples
+Command/Imperative 	
+
+STRONG
+
+WEAK
+	
+
+Maintain the machine properly!
+
+Write the report!
+Active Indicative*
+
+(S → V)
+	
+
+He maintains the machine regularly.
+
+She writes reports frequently.
+Active conditional 	
+
+She would maintain the machine if he would let her.
+
+He would write reports if he had more training.
+Gerunds ( __ -ing)
+
+Infinitives (to ___)
+
+(these do not function as verbs in your sentence; actual verbs are highlighted in yellow)
+	
+
+While maintaining the machine, he gets quite dirty.
+
+Report writing takes skill.
+
+It takes a lot of time to maintain this machine.
+
+To write effectively, one must get a sense of the audience.
+Passive   (S ← V)
+
+Passive Conditional
+	
+
+The machine is maintained by him.
+
+It would be maintained by her if…
+
+The report was written by her.
+
+Reports would be written by him if…
+Nominalizations (verbs turned into abstract nouns)
+
+Participles (nouns or adjectives that used to be verbs)
+	
+
+Machine maintenance is dirty work.
+
+A well-maintained machine is a thing of beauty.
+
+Written work must be free of errors.
+
+While you are not likely to use the command form very often, unless you are writing instructions, the second strongest form, Active Indicative, is the one you want to use most often (say, in about 80% of your sentences).
+
+Part of the skill of using active verbs lies in choosing the verbs that precisely describes the action you want to convey. English speakers have become somewhat lazy in choosing a small selection of verbs most of the time (to be, to do, to get, to make, to have, to put); as a result, these often-used verbs have come to have so many possible meanings that they are almost meaningless. Try looking up “make” or “have” in the dictionary; you will see pages and pages of possible meanings! Whenever possible, avoid these bland verbs and use more precise, descriptive verbs, as indicated in Table 2.4.2.
+TABLE 2.4.2 Bland vs. descriptive verbs [Skip Table]
+Bland Verbs 	Descriptive Verbs
+
+Signal Verbs:
+
+Says
+States
+Talks about
+Discusses
+Writes
+	
+
+Describe the rhetorical purpose behind what the author/speaker “says”:
+
+Explains, clarifies
+Describes, illustrates
+Claims, argues, maintains
+Asserts, stresses, emphasizes
+Recommends, urges, suggests
+
+Is, are, was, were being been
+
+Is verb-ing
+	
+
+Instead of indicating what or how something “is,” describe what it DOES, by choosing a precise, active verb.
+
+Replace progressive form (is ___ing) with  indicative form
+
+She is describing → She describes
+
+Get, gets
+	
+
+Usually too colloquial (or passive); instead you could use more specific verbs such as
+
+Become, acquire, obtain, receive, prepare, achieve, earn, contract, catch, understand, appreciate, etc.
+
+Do, does
+	
+
+Avoid using the emphatic tense in formal writing:
+
+It does work →  it works.
+
+I do crack when I see apostrophe errors → I crack when I see apostrophe errors.
+
+Instead:  Perform, prepare, complete, etc.
+
+Has, have
+
+Has to, have to
+	This verb has many potential meanings! Try to find a more specific verb that “have/has” or “has to”:
+
+    She owns a car
+    They consume/eat a meal
+    The product includes many optional features
+    The process entails several steps
+
+Instead of “have to” try:  Must, require, need, etc.
+
+Make
+	
+
+Build, construct, erect, devise, create, design, manufacture, produce, prepare, earn, etc.
+
+Make a recommendation → recommend
+Make a promise → promise
+Make a plan → plan
+
+For more detailed information on using signal verbs when introducing quotations, see Appendix C: Integrating Source Evidence into Your Writing.
+
+EXERCISE 2.6 Improve the following sentences by elevating the verb and cutting clutter
+
+    Market share is being lost by the company, as is shown in the graph in Figure 3.
+    A description of the product is given by the author.
+    An investigation of the issue has been conducted by her.
+    His task is regional database systems troubleshooting handbook preparation.
+    While a recommendation has been made by the committee, an agreement to increase the budget will have to be approved by the committee.
+
+EXERCISE 2.7 Revision practice
+The following paragraph on The Effects of Energy Drinks does not conform to the 7Cs and contains far too many “to be” verbs. Revise this paragraph so that it has a clear topic sentence, coherent transitions, correct grammar, and concise phrasing. In particular, try to eliminate all “to be” verbs (am, is, are, was, were, being, been, be), and rephrase using strong, descriptive, active verbs. The first 7 are highlighted for you. Try to cut the word count (260) in half.
+
+Energy Drinks are able to be consumed in many varied and different ways by people all over the world. Moreover, drinking these energy drinks is able to provide people in today’s society with the helpful benefits of increased awareness and energy. Besides, even though there are enhancements that may be present from drinking an energy drink, the negative side effects are posing more of a threat to a person than the energy boost that is able to be achieved. In a survey that was taken in the United States at an American university, it was reported that fifty one percent of participants were consuming greater than three energy drinks each month in the semester [1]. Looking at this statistic, it can be seen that a majority of students in university are drinking energy a large amount of drinks on a very regular basis. Which can be the cause of some health problems experienced by students. In the same study, it was also shown that energy drinks are capable of helping to increase energy and athletic endurance; for those who drank it. Despite the fact that there are some benefits to be had from drinking energy drinks, there is the problem of the negative side affects that are caused by the drinking of these energy drinks. However, the side affects that were commonly reported in the study are: headaches, and “energy crashes” (Smith 5). Being a potentially more severe problem than the minor problems of headaches and “crashes;” there is definitely the possibility of people which are becoming addicted to caffeine.
+
+Here is the exercise in a Word document for you to download and revise:
+
+Revision Exercise – Energy Drinks (.docx)
+
+After trying the exercise, click on the link below to compare your revision to effective revisions of this passage done by other students:
+
+Sample Revisions of Exercise 2.7 (.docx)
+
+Table 2.4.3 sums up many key characteristics of effective professional style that you should try to avoid (poor style) and implement (effective style) while writing technical documents.
+TABLE 2.4.3 Key characteristics of effective professional style Poor Style 	Effective Style
+Low VERB/WORD ratio per sentence 	High VERB/WORD ratio per sentence
+Excessive ‘is/are’ verbs 	Concrete, descriptive verbs
+Excessive passive verb constructions 	Active verb constructions
+Abstract or vague nouns 	Concrete and specific nouns
+Many prepositional phrases 	Few prepositional phrases
+Subject and verb are separated by words or phrases 	Subject and verb are close together
+Verb is near the end of the sentence 	Verb is near the beginning of the sentence
+Main idea (subject-verb relationship) is difficult to find 	Main idea is clear
+Sentence must be read more than once to understand it 	Meaning is clear the first time you read it
+Long, rambling sentences 	Precise, specific sentences

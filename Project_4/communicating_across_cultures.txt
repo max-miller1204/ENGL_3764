@@ -1,0 +1,76 @@
+13. Communicating across Cultures
+
+The goal of this chapter is to consider the current cultural perspective where you have been writing and begin to think about readers and colleagues from another culture. This is a start of the conversation, to be sure; it is not meant to be an exhaustive examination of culture(s). Rather, the intent is to start where you are—with a product of technical communication you have created this term, for context, with your own current cultural understanding(s)—and to reconsider your own perspective and how it affects your technical writing process.
+
+This chapter begins with understanding culture as a construct and then examines your own influences and contexts. Later in the chapter, the focus is looking at relationships between cultures and, at times, considering cultural revisions in context of your own writing.
+
+ 13.1 Understanding Culture
+
+Let us begin with this working definition:
+
+Culture consists of the shared beliefs, attitudes, behaviors, values, and assumptions shared by an identified group of people.
+
+In technical writing context, an “identified group of people” could be as identified through prewriting work, as in Chapter 2.1 “Types of Audiences”.
+Try this
+
+For deeper meaning, revisit the definition italicized above after you read each of the following five items. As you do, think about these in terms of classroom expectations. Then, think about these in terms of any workplace experiences you have. Are there any difference or similarities? How did you learn these conventions?
+
+As you work through this chapter, remember these five things about culture:
+
+    It is learned. Geert Hofstede views culture as consisting of mental programs, calling it softwares of the mind, meaning each person “carries within him or herself patterns of thinking, feeling, and potential acting which were learned throughout their lifetime.” Similarly, Peter Senge argues that mental models lock individuals and groups into a specific perception about the world. Like a computer, we are programed to act or behave in certain ways. The conscious and unconscious learning we undergo, over time, turns into beliefs that we consider to be valid. We then teach each other that these beliefs are cultural norms, and they are then expressed in our daily lives as behaviors and actions.
+    It is shared. Although you may think of yourself as an individual, you share beliefs, rituals, ceremonies, traditions, and assumptions with people who grew up or live in similar cultural backgrounds. It is easier for you to relate to someone who has shared value systems and ways of doing things than someone who does not share the same values. The patterns of culture bind us together and enable us to get along with each other.
+    It is dynamic. Culture is dynamic and thus complex. Culture is fluid rather than static, which means that culture changes every day, in subtle and tangible ways. Because humans communicate and express their cultural systems in a variety of ways, it can be hard to pinpoint exactly what cultural dynamics are at play. It is important to pay attention to the cultural context of a communication to understand the depths of its dynamic properties.
+    It is systemic. In systems theory, systems are interrelated interconnected parts that create a whole. There are patterns of behavior, deeply rooted structural systems, which are beneath the waterline. What we see at the top of the iceberg are the behaviors; we do not see what contributes to those behaviors. To address the system, one must be able to address the underlining patterns. These patterns, because they are deeply embedded in the system, will take up significant effort, time, and resources. Changes to the system are slow and gradual; visible changes may not appear until months, or even years, later.
+    It is symbolic. Symbols are both verbal and nonverbal in form within cultural systems, and they have a unique way of linking human beings to each other. Humans create meaning between symbols and what they represent; as a result, different interpretations of a symbol can occur in different cultural contexts.
+ 13.2 Understanding Cultural Context
+
+Before you move forward in addressing other cultures, take a quick survey to see where you identify individually. Erin Meyer, in her book The Culture Map: Breaking through the Invisible Boundaries of Global Business, explores not just expectations and understandings informed by culture but also how different cultural context thresholds affect transcultural communication.
+
+For starters, you might take Meyer’s self-assessment questionnaire: What’s Your Cultural Profile.
+Try this
+
+Take a moment to reflect on your results. Is there anything you learned that you did not know about your cultural profile? Is there anything you do not understand about the results? This is a good place to share via discussion with your colleagues about what you found and see if you have any obvious similarities with anyone in your class that you may not have known before.
+
+Now that you have a partial idea of your cultural profile, take a moment to watch these two videos. First, in this YouTube video, Meyer discusses context: “Low Context vs High Context Societies.” Next, view this video from Meyer’s webpage that discusses “upgraders” and “downgraders” and their role in culture and disagreement: “Lost in Translation.”
+
+In technical writing, we often conduct a piece of communication for a given reader, but how often do you think about the primary reader’s culture? What would you change the communication if the reader has a different cultural threshold? How much thought do you put into colors, layout, and language? Are there different instances where you need to build a relationship or be more direct, more visual?
+
+ 13.3 Deepening Cultural Understanding
+
+In technical writing, it is further important to understand cultural communication because, like other cultural systems, organizational culture controls the behavior, values, assumptions, and beliefs of organizational members. It is a combination of organizational members’ own beliefs and the values, beliefs, and assumptions of the organization. It is the role of the organizational leader, as a change agent, to help create a positive organizational culture that meets the demands of a competitive environment, board and shareholder expectations, and employee career satisfaction.
+
+As a professional communicator in contemporary society, you need to be aware that the very concept of community is undergoing a fundamental transformation.
+Try this
+
+Think about two different times you have been part of two different communities concurrently (for example, even different classes in the same term). What were some of the differences in how communication functioned in the respective environments? What affected those differences? Subject? Instructor? Peers? Style of class?
+
+Intercultural and international business communication has taken on a new role for students as well as career professionals.
+
+Global business is more than trade between companies located in distinct countries; indeed, that concept is already outdated. Intercultural and international business focuses less on the borders that separate people and more on the communication that brings them together. Business communication values clear, concise interaction that promotes efficiency and effectiveness. You may perceive your role as a communicator within a specific city, business, or organization, but you need to be aware that your role crosses cultures, languages, value and legal systems, and borders.
+
+However, it is important to know we are still working with human constructs. From the building we erect that represents design values to the fences we install that delineate borders, our environment is a representation of culture, but it is not all that is culture.Culture involves beliefs, attitudes, values, and traditions that are shared by a group of people, as well as the psychological aspects of our expectations of the communication context.
+Try this
+
+Pick an assignment from this class that you think might fit for a cultural revision. This might be something you do as an individual or something you select from work a colleague has done.
+
+    Through research, discussion, or any other method, select a culture that you will want to amend this piece of communication for. In other words, change the culture of the primary reader of your communication.
+    Revisit Chapter 2 “Audience Analysis” from our Technical Writing book.
+    Conduct any other research that will allow you to learn more about the changes you might need to make to better allow your new primary reader to take action.
+    What would you change about that document to fit a primary reader from a different culture?
+
+ 13.4 Defining Intercultural Communication
+
+In defining intercultural communication, there are eight components of communication to work with and yet the writer still must represent holistic meaning. It may be tempting to consider only the (1) source and (2) receiver within a transaction as a representation of intercultural communication, but doing so could mean missing the other six components—(3) message, (4) channel, (5) feedback, (6) context, (7) environment, and (8) interference—in every communicative act. Each component influences and is influenced by culture. Culture is represented in all eight components with every communication. In this context, all communication is intercultural.
+
+It may be tempting to think of intercultural communication as interaction between two people from different countries. While two distinct national passports may be artifacts, or nonverbal representations of communication, what happens when two people from two different parts of the same country communicate? From high and low Germanic dialects, to the perspective of a Southerner versus a Northerner in the United States, to the rural versus urban dynamic, geographic, linguistic, educational, sociological, and psychological traits influence communication.It is not enough to say that someone from rural Southern Chile and the capital, Santiago, bothspeak Castellano (the Chilean word for the Spanish language), so that communication between them must be intracultural communication, or communication within the same culture. What is life like for the rural Southerner? For the city dweller? Were their educational experiences the same? Do they share the same vocabulary? Do they value the same things? To a city dweller, all the sheep look the same. To the rural Southerner, the sheep are distinct, with unique markings; they have value as a food source, a source of wool with which to create sweaters and socks that keep the cold winters at bay, and in their numbers they represent wealth. Even if both Chileans speak the same language, their socialization will influence how they communicate and what they value, and their vocabulary will reflect these differences.
+
+Take this intranational comparison a step further. Within the same family, can there be intercultural communication? If all communication is intercultural, then the answer would be yes. Imagine a three-generation family living in one house. The grandparents may represent another time and different values from the grandchildren. The parents may have a different level of education and pursue different careers from the grandparents; the schooling the children are receiving may prepare them for yet another career. From music, to food preferences, to how work is done may vary across time; Elvis Presley may seem like ancient history to the children. The communication across generations represents intercultural communication, even if only to a limited degree.But suppose you have a group who are all similar in age and educational level. Do gender and the societal expectations of roles influence interaction? Of course. (Revisit the first Try This from “Deepening Cultural Understanding.”) And so among these students not only do the boys and girls communicate in distinct ways but also not all boys and girls are the same. With a group of sisters, there may be common characteristics, but they will still have differences, and these differences contribute to intercultural communication. We are each shaped by our upbringing and it influences our worldview, what we value, and how we interact with each other. We create culture, and it creates us.
+Try this
+
+Revisit the revised audience analysis exercise from the previous Try This. For the target assignment and primary reader of a new cultural context, If you were to have to resubmit this document in a different culture with a different context threshold, what would you do in the revision?
+
+Now, take it a step further: If you were a supervisor for this document, and the author / writer were of another culture, how would you make your revision suggestions? How would you communicate those decisions across a different context threshold?
+
+Culture is part of the very fabric of our thought, and we cannot separate ourselves from it, even as we leave home, defining ourselves anew in work and achievements. Every business or organization has a culture, and within what may be considered a global culture, there are many subcultures or co-cultures. For example, consider the difference between the sales and accounting departments in a corporation. We can quickly see two distinct groups with their own symbols, vocabulary, and values. Within each group, there may also be smaller groups, and each member of each department comes from a distinct background that in itself influences behavior and interaction. Now, change that context of a piece of communication leaving your computer. Who will read it? Who could read it? What will your colleagues or readers of another culture take from it—intended or not?
+
+Sometimes, the focus of technical communication is quite easy; the primary reader is clearly targeted through demographic research. But, think about how much more effective, more dynamic, a communication could be if the writer considered the potential cultural perspectives at work when the document is read.

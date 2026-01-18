@@ -1,0 +1,25 @@
+To: Professor Zan
+From: Max Miller
+Date: January 9, 2026
+Subject: Proposed Topic for Project Three: AI Course Scheduling Chatbot
+I have selected a potential subject for my Goods & Services Proposal. I would like to write my
+proposal on the development of an AI powered course scheduling chatbot that helps students
+build their preferred class schedules based on availability, course requirements, and personal
+preferences.
+I am interested in this topic because course registration is often stressful and confusing for
+students. Many students struggle with overlapping class times, limited seat availability, and
+balancing their academic requirements with work or personal commitments. An AI chatbot
+designed for course scheduling could simplify this process by allowing students to input their
+preferences, such as preferred class times, days of the week, instructors, online vs. in-person
+classes, and workload limits, and receive optimized schedule options. This project would let me
+explore how artificial intelligence can improve efficiency and user experience in an academic
+environment while also addressing a real and common problem faced by students. Additionally,
+it aligns well with my interest in AI applications that provide practical, everyday solutions.
+This proposal would be useful because it focuses on a service that benefits both students and
+schools. Students would save time and reduce scheduling conflicts, while schools could improve
+advising efficiency and student satisfaction. It would also allow me to research existing
+scheduling systems, chatbot technology, and AI decision making processes, which would
+strengthen my technical and analytical skills.
+Please let me know if you approve of this topic or if you have suggestions to refine it further. I
+would appreciate any feedback you have before I move forward with the full proposal. You may
+contact me at maxmiller@vt.edu if additional information is needed

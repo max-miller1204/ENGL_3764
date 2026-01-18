@@ -1,0 +1,48 @@
+Course Portfolio Introduction
+Max Miller
+ENGL 3764: Technical Writing
+January 17, 2026
+
+What I Have Learned
+
+This term in ENGL 3764 has deepened my understanding of technical writing as a discipline that extends far beyond simply conveying information. I entered the course with the assumption that technical writing meant producing accurate documentation, but I now understand that effective technical communication requires careful attention to audience, purpose, design, and style.
+
+About technical writing itself, I learned to approach every document with a reader-centered mindset. The 7 Cs (clear, coherent, concise, concrete, correct, complete, and courteous) have become a mental checklist I apply whenever I write. I also gained appreciation for plain language principles and how avoiding nominalizations and jargon makes documents more accessible. The distinction between writing that merely presents information versus writing that enables readers to find, understand, and act on information shaped my work throughout the term.
+
+Regarding career writing, I explored genres I will encounter as a software engineer. Through Project One, I researched five common writing types: technical documentation, internal memos, bug reports, design specifications, and user documentation. This exercise helped me recognize that writing is integral to collaboration, decision-making, and accountability in software engineering. Understanding these genres gives me a framework for professional communication.
+
+Document design emerged as another critical skill area. Learning the CRAP principles (Contrast, Repetition, Alignment, and Proximity) transformed how I approach the visual organization of information. I now understand that effective design is not merely aesthetic but functional, guiding readers through documents and reinforcing the hierarchy of information. My work on the Git instructions in Project Two allowed me to apply these principles through deliberate use of headings, numbered lists, white space, and screenshots.
+
+Finally, this course strengthened my project management abilities. Breaking complex assignments into phases, meeting deadlines, and iterating on drafts based on feedback are skills that translate directly to professional software development workflows. The proposal assignment in Project Three required me to plan a 20-week development timeline, which paralleled the kind of project scoping I will do in my career.
+
+Setbacks and What I Would Do Differently
+
+While the course went smoothly overall, I recognize opportunities for improvement in my work. In my Git instructions document, Professor Zan noted that my visuals could have been annotated more thoroughly to contextualize them with the specific steps outlined. If I were to revise that assignment, I would add captions to each screenshot and ensure consistent sizing across all images for a more streamlined design. Additionally, while my proposal included four research sources, I would have liked to explore a broader range of literature on AI applications in higher education to further strengthen my argument. These are not failures but rather refinements I would make given the opportunity to complete the work again.
+
+Self-Assessment
+
+I believe I performed strongly in ENGL 3764 this term. My work demonstrated consistent improvement from Project One through Project Three, with increasingly sophisticated attention to audience analysis, document design, and genre conventions. The detailed feedback I received on my Git instructions and AI chatbot proposal validated that I was successfully applying course concepts. I met all deadlines, engaged thoroughly with the readings, and produced polished final documents. Most importantly, I approached each assignment as an opportunity to develop skills I will use in my career rather than simply completing requirements. This mindset helped me produce work I am genuinely proud of.
+
+Course Outcomes and Artifacts
+
+The following course outcomes reflect areas where I engaged most deeply, with specific artifacts demonstrating that engagement.
+
+CLO 1: Analyze the rhetorical situation and determine the appropriate audience or users of written communication, considering the needs of global audiences and people with disabilities.
+
+My Audience Analysis Memo for Project Two exemplifies this outcome. I identified my target audience as first and second-year college students new to version control, analyzed their knowledge level and potential frustrations, and explained how I would adapt my document to meet their needs. This systematic analysis shaped every subsequent decision in my Git instructions.
+
+CLO 4: Use conventions of various workplace genres, such as proposals, instructions, correspondence, reports, and slide decks, with understanding of how the genre conventions can be used as heuristics and principles of arrangement.
+
+My Goods and Services Proposal for Project Three demonstrates command of the proposal genre. The document follows established conventions: purpose statement, executive summary, introduction, detailed proposed program with phased tasks, qualifications section, timeline with Gantt chart, itemized budget, and properly formatted references. Understanding these conventions as heuristics allowed me to organize complex information effectively.
+
+CLO 6: Apply principles of effective visual design for print and electronic presentation, including hierarchical, chronological, and spatial arrangements.
+
+My Git User Instructions showcase visual design principles. I employed hierarchical organization through descriptive headings and subheadings, numbered lists for sequential steps, bulleted lists for non-sequential items, and consistent formatting throughout. Screenshots provided visual reinforcement. Professor Zan noted that my formatting made the guide easy to navigate and accommodated complex information in an easy-to-discern fashion.
+
+CLO 7: Identify and apply the principles of effective style in the composing of usable, reader-centered written communications.
+
+My Technical Description Evaluation from Project Two reflects engagement with reader-centered style. In evaluating the Pro Git book's description of Git, I identified stylistic issues: rapid introduction of technical terms without examples, insufficient integration of visuals with text, and blended conceptual and workflow explanations without clear signposting. This critical analysis required me to apply the principles of effective style to evaluate another writer's work.
+
+Closing Reflection
+
+ENGL 3764 has equipped me with practical skills bridging my technical education and the communication demands of professional software engineering. I now understand that clear, audience-centered writing is not supplementary to technical work but essential to it. The genres I practiced, from memos to proposals to user documentation, are the same ones I will produce throughout my career. I leave this course more confident in my ability to write effectively for diverse audiences and more aware of how thoughtful design and style choices make technical information accessible and actionable.

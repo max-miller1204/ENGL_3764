@@ -1,0 +1,44 @@
+To: Professor Zan
+From: Max Miller
+Subject: Evaluation of “What is Git?”
+Date: January 2, 2026
+Link evaluated: “Getting Started – What is Git?” from the Pro Git book: https://git-
+scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+The “What is Git?” section of the Pro Git book offers an informative introduction to Git by
+defining it, contrasting its design with other version control systems, and outlining key
+concepts like snapshots, local operations, integrity, and the three states of files. Overall,
+the description is effective in clarifying Git’s core ideas, but it has some limitations in
+organization and visual integration that affect its accessibility for beginners. This
+description generally works well but could be improved in clarity, structure, and visual
+support for learners new to version control.
+One strength of the description is that it clearly introduces Git and highlights what makes it
+distinct from prior version control systems. The text begins by urging readers to set aside
+assumptions from older systems (CVS, Subversion) and then explains that Git stores data
+as snapshots of the project rather than as a series of file differences. This conceptual
+framing helps readers appreciate Git’s architecture and philosophy, contrasting Git’s
+snapshot model with the delta-based approach used by other VCSs. It also emphasizes
+that most Git operations are local and therefore fast, and it explains the importance of data
+integrity through SHA-1 hashing. Moreover, the section clearly describes the three main file
+states (modified, staged, committed) and the related areas in a Git project (working tree,
+staging area, Git directory), which are foundational concepts for practical Git use. These
+explanations help users understand the behavior they will observe when using Git
+commands.
+However, the description also has weaknesses that may make it harder for some learners
+to follow. First, the organization blends conceptual explanations (snapshots vs deltas) with
+workflow descriptions (three states) without strong signposting or summaries, which can
+feel overwhelming to readers encountering these ideas for the first time. While there are
+images for the snapshot model and the working tree/staging area/Git directory, they are
+not annotated nor directly discussed in the text to reinforce understanding; learners must
+interpret the visuals on their own, which reduces effectiveness. Second, important
+technical terms like “staging area” and “Git directory” are introduced rapidly without
+concrete examples of commands that illustrate how users interact with them (e.g., git add,
+git commit). This can lead to a gap between conceptual understanding and practical
+application. Finally, the description assumes some familiarity with version control jargon,
+which could hurt readers completely new to the subject.
+In summary, the “What is Git?” section of the Pro Git book succeeds in introducing key
+concepts clearly and accurately, especially in contrasting Git with older VCS models and
+outlining its design strengths. However, it could be improved by reorganizing content for
+readability, enhancing the use of annotated visuals, and connecting conceptual
+descriptions more directly with practical examples of Git usage. For learners new to
+version control, these enhancements would make the technical description even more
+accessible and effective.

@@ -1,0 +1,232 @@
+Virginia Tech
+Registrar's Office
+280 Alumni Mall
+Blacksburg, VA 24060
+Date: January 13, 2026
+To: Dr. Maria Thompson
+University Registrar
+Virginia Tech Registrar's Office
+From: Max Miller
+Undergraduate Student, Virginia Tech
+Subject: Proposal for Development of AI Powered Course Scheduling Chatbot
+Purpose
+The purpose of this proposal is to request authorization to develop an AI-powered course
+scheduling chatbot that will simplify the course registration process for Virginia Tech students
+and reduce the administrative burden on the Registrar's Office.
+Summary
+On December 15, 2025, the Virginia Tech Registrar's Office issued a request for proposals to
+improve the student course registration experience. This proposal responds to that request by
+outlining a plan to develop an intelligent chatbot system that assists students in building
+optimized class schedules based on their degree requirements, personal preferences, and current
+course availability.
+Currently, Virginia Tech students navigate course registration manually through HokieSpa, which
+requires them to independently research course options, check prerequisites, identify time
+conflicts, and repeatedly adjust their schedules when courses fill. This process is time consuming
+and often frustrating for students, particularly underclassmen who may be unfamiliar with the
+system. The result is a high volume of scheduling related inquiries to the Registrar's Office,
+academic advisors, and departmental staff during registration periods.
+An AI powered chatbot would address these challenges by providing personalized scheduling
+assistance through a conversational interface. The system would analyze each student's degree
+requirements, completed coursework, and stated preferences to generate optimized schedule
+options. By integrating with Banner (HokieSpa web provider) and providing current course
+availability data, the chatbot would help students build schedules more efficiently while reducing
+the burden on university staff.
+
+    Jenna Zan
+    great specificity!
+
+    Jenna Zan
+    clearly stated purpose that captures the broader scope of your proposal and the problem(s) it responds to
+
+Jenna Zan
+I admire how well you highlight the problem or exigence your proposal responds to, which heightens its persuasive power and firmly roots it in a real-world, local context.
+
+This proposal outlines a comprehensive development plan including requirements analysis,
+system design, AI model development, integration with existing university systems, user
+interface creation, and thorough testing. To complete this project, I estimate approximately 20
+weeks of development time at a total cost of $47,740.
+If this proposal is approved, I would begin development immediately, submitting a progress
+report at the 10-week mark and delivering a fully functional system by June 15, 2026.
+Introduction
+On December 15, 2025, the Virginia Tech Registrar's Office identified course registration as a
+key area for technological improvement and student experience enhancement. The current
+registration process, while functional, presents significant challenges for students and creates
+administrative strain on university resources.
+Virginia Tech serves over 37,000 students who register for courses each semester through
+HokieSpa. While HokieSpa provides access to course information and registration functionality,
+it requires students to manually research courses, verify prerequisites, identify time conflicts, and
+build schedules without intelligent assistance.
+The current system creates several problems for students and the university:
+• Students spend excessive time building schedules, often 3-5 hours or more, only to find courses
+fill quickly
+• Scheduling conflicts and prerequisite errors are common, leading to registration errors and
+frustration
+• High volume of support inquiries during registration periods creates significant workload for
+staff
+• Inefficient use of course capacity as students lack comprehensive information about alternatives
+• Student dissatisfaction with the registration experience, consistently identified as one of the
+most stressful aspects of university life
+The goal of this proposal is to develop an AI powered chatbot that addresses these challenges by
+providing intelligent, personalized scheduling assistance to all Virginia Tech students. Research
+has demonstrated that artificial intelligence can significantly enhance educational opportunities
+and student services in higher education institutions (Barrett et al., 2019). This system would
+improve student satisfaction, reduce the administrative burden on university staff, and optimize
+the use of university course resources.
+Proposed Program
+I propose to develop an AI powered course scheduling chatbot that integrates seamlessly with
+Virginia Tech's existing registration systems. Similar implementations, such as CollegeBot, have
+demonstrated the effectiveness of conversational AI approaches in helping students navigate
+complex college processes (Daswani et al., 2020). The chatbot would feature a natural language
+interface, machine learning algorithms for understanding student preferences, and integration
+with Banner for current course data.
+
+    Jenna Zan
+    orienting overview of contents and highlights from your proposal
+
+Jenna Zan
+orienting snapshot of context for your proposal; I admire your integration of data, which showcases a thorough grasp of the issue/context your proposal responds to
+
+    Jenna Zan
+    apt list of obstacles/challenges; consider indenting for readability
+
+I propose the following five-phase development plan to create and deploy this system:
+Task 1: Requirements Gathering & System Design (Weeks 1-4)
+In this initial phase, I would work with Registrar's Office staff to understand current pain points
+and design the technical architecture. The design would follow established cognitive framework
+models for student support chatbots in higher education (Dhandayuthapani, 2022). Key activities
+include:
+• Conducting interviews with Registrar's Office staff, advisors, and IT personnel
+• Reviewing Banner system documentation and API specifications; identifying FERPA
+compliance requirements
+• Designing chatbot conversation flows, user interface mockups, and database schema
+• Specifying the schedule optimization algorithm and integration architecture with Banner and
+degree audit systems
+Deliverable: Comprehensive requirements and design specification document with technical
+diagrams and interface mockups.
+Task 2: AI Model Development (Weeks 5-8)
+This phase focuses on building the artificial intelligence capabilities that power the chatbot. The
+schedule optimization algorithm would use techniques from operations research and constraint
+satisfaction, building on proven approaches to course scheduling optimization in universities
+(Zhang, 2022). Major activities include:
+• Training the natural language processing model to understand student queries and educational
+terminology
+• Developing the schedule optimization algorithm that balances competing constraints (time
+preferences, workload, degree requirements, course availability)
+• Building the recommendation engine that suggests alternative courses when preferred options
+are unavailable
+• Creating prerequisite checking logic and conflict detection systems
+I would use established AI frameworks and libraries, customizing them for Virginia Tech's
+specific needs and training models on anonymized historical enrollment data.
+Task 3: System Integration & User Interface (Weeks 9-12)
+Once the AI models are functional, I would integrate the chatbot with Virginia Tech's existing
+systems and build the user interfaces:
+• Connecting to Banner for student records, course catalog, and current enrollment data;
+integrating with degree audit system
+• Connecting to HokieSpa for seamless registration handoff and implementing data
+synchronization and monitoring
+
+Jenna Zan
+Nice work breaking down tasks, from the preliminary to the final stages; you showcase a high degree of planning/prep as a foundational element of your proposal. Your choice to include clear deliverables linked with each task further enhances the purpose-driven nature of your proposal. 
+
+I also appreciate how you formatted this portion of your proposal, making perusal of key steps and related content easy to navigate (ex. bolding, bulleted lists, subheaders, italics)
+
+• Developing web and mobile interfaces with modern, intuitive chat design
+• Implementing accessibility features for ADA compliance
+The interface would follow Virginia Tech's branding guidelines and integrate naturally with
+existing university web properties.
+Task 4: Testing & Pilot Program (Weeks 13-16)
+Thorough testing and controlled pilot deployment are essential before full release:
+• Conducting unit testing, integration testing, and load testing to simulate high traffic during peak
+registration
+• Running user acceptance testing with 50-75 students representing different majors and class
+years
+• Launching pilot program to 500-1000 students and monitoring performance and collecting
+detailed feedback
+• Making refinements to AI models and interface based on pilot results
+Any issues discovered would be documented, prioritized, and resolved before moving to full
+deployment.
+Task 5: Full Deployment & Evaluation (Weeks 17-20)
+With pilot results analyzed and improvements implemented, the system would be ready for
+university deployment and evaluation:
+• Rolling out the chatbot to all Virginia Tech students
+• Creating comprehensive documentation for system maintenance and establishing support
+protocols
+• Analyzing usage data and measuring success against defined metrics (reduced scheduling time,
+decreased inquiries, improved satisfaction)
+• Preparing final comprehensive report for Registrar's Office with results, recommendations, and
+maintenance guidelines
+Qualifications and Experience
+I am qualified to lead this project based on my academic background, technical skills, and direct
+experience with the problem domain.
+Academic Background: I am currently a junior majoring in Computer Science at Virginia Tech
+with a concentration in Artificial Intelligence and Machine Learning. Relevant coursework
+includes CS 4804 (Artificial Intelligence), CS 3724 (Human-Computer Interaction), CS 4624
+(Multimedia and Information Access), CS 4604 (Database Management), and STAT 4714
+(Probability and Statistics). I have maintained a 3.7 GPA and am on track to graduate in Spring
+2027.
+
+Jenna Zan
+I admire your choice to integrate testing and evaluation protocols in the final stages of the proposed plan; this underscores your commitment to the integrity/success of the project and further bolsters credibility
+
+Technical Skills: I have experience with natural language processing, machine learning
+algorithms, and neural networks, with proficiency in TensorFlow, PyTorch, and scikit-learn. I
+possess strong programming skills in Python, Java, and JavaScript, with experience in React and
+Node.js frameworks. I am proficient in SQL and NoSQL databases, RESTful APIs, and system
+integration, with training in human-computer interaction principles and user experience design.
+Project Experience:
+• Developed a machine learning-based course recommendation system achieving 85% accuracy
+(CS 4804, Fall 2025)
+• Created a web application for student organization management with 200+ active users (2024-
+2025)
+• Contributed to open-source AI projects on GitHub, including natural language processing tools
+Understanding of the Problem Domain: As a current Virginia Tech student, I have direct
+experience with the course registration process and its challenges, having navigated registration
+for six semesters. Through my role as a teaching assistant for CS 1064, I have observed how new
+students struggle with university systems. This personal experience gives me valuable insight
+into user needs and pain points.
+Timeline
+Figure 1 presents a Gantt chart showing the schedule for completing this project over 20 weeks.
+Figure 1. Project Timeline and Gantt Chart
+Budget
+The following table provides an itemized budget for developing and deploying the AI-powered
+course scheduling chatbot:
+
+    Jenna Zan
+    excellent work highlighting your relevant qualifications, making it clear how they connect with key elements of the proposal
+
+    Jenna Zan
+    I admire your integration of specific examples (experiences) here
+
+    Jenna Zan
+    streamlined breakdown of schedule--I love how polished and aesthetically balanced this design approach is
+
+    Jenna Zan
+    for consistence, consider labeling this chart "figure 2); otherwise, this is a practical and detailed breakdown of  your budget
+
+Category Main Items Cost
+Personnel Project lead, development
+support $26,000
+Software & Technology AI/ML platform, cloud
+hosting, tools $7,100
+Integration & Infrastructure System integration, security
+& compliance $7,000
+Testing & Training User testing, pilot support,
+training materials $3,300
+Contingency 10% reserve for unexpected
+costs $4,340
+Total $47,740
+References
+Barrett, M., Branson, L., Carter, S., DeLeon, F., Ellis, J., Gundlach, C., &
+Lee, D. (2019). Using artificial intelligence to enhance educational
+opportunities and student services in higher education. Inquiry: The
+Journal of the Virginia Community Colleges, 22(1), 11.
+Daswani, M., Desai, K., Patel, M., Vani, R., & Eirinaki, M. (2020, July).
+CollegeBot: a conversational AI approach to help students navigate
+college. In International Conference on Human-Computer Interaction
+(pp. 44-63). Cham: Springer International Publishing.
+Dhandayuthapani, V. B. (2022). A proposed cognitive framework model for a
+student support chatbot in a higher education institution. International
+Journal of Advanced Networking and Applications, 14(2), 5390-5395.
+Zhang, Q. (2022). An optimized solution to the course scheduling problem in
+universities under an improved genetic algorithm. Journal of Intelligent
+Systems, 31(1), 1065-1073.

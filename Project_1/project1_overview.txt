@@ -1,0 +1,42 @@
+Overview
+
+Technical writing is any kind of writing you might be called upon to produce for an audience based on highly specialized knowledge. Such knowledge may belong to a team of experts (e.g., in engineering or medicine) and it may rely upon highly technical processes whose operations depend upon mathematics, coding, intricate measurement, or other instrumentation, both computational and analog. Technical writing usually serves as a go-between, communicating complex technical details to non-expert audiences, though it can also include the elaborate documentation processes by which individuals and teams keep detailed records of their research and development where technical operations are involved. The phrase "technical writing" refers not only to complex, lengthy, heavily-illustrated documents like reports and user guides, but also to shorter pieces of writing like memos, letters, and progress reports.
+
+The Society for Technical Communication
+
+Links to an external site., a professional society to which many professional and technical writers belong, defines such writing as
+
+    Communicating about technical or specialized topics, such as computer applications, medical procedures, or environmental regulations.
+    Communicating by using technology, such as web sites, help files, or social media sites.
+    Providing instructions about how to do something, regardless of how technical the task is or even if technology is used to create or distribute that information.
+
+Technical writing tasks might extend, depending upon your career, to designing user documentation, producing white papers for a product or service, or setting up and maintaining web sites, from text to visuals to code. Technical writing is anything you do as a writer out there, regardless of whether you are a head chef of a Michelin restaurant, a high rise construction engineer, a data scientist, a civil engineer, a computer programmer, or a high school principal.
+
+The first project of the course introduces you not only to the concept of technical writing in general but also to several foundational principles upon which your writing for this course should be built: persuasion, audience analysis, ethics, and language awareness.
+Objectives
+
+Upon completion of this project, you will be able to:
+
+    Analyze the intended audience for your written communication. (CLO 1)
+    Determine rhetorical strategies for persuading your intended audience. (CLO 1)
+    Evaluate the ethical implications of your communications. (CLO 1, 2)
+    Explain and apply the principles of plain language to your written communications. (CLO 1)
+
+Project One: Orienting to Technical Writing (12/26-12/30)
+
+    Read
+        Last, Introduction & Ch. 1 (1-1.5), "What is Technical Communication? 
+
+Links to an external site."
+Huntsman, Ch. 2, "Ethics in Technical Communication
+Links to an external site." 
+Last, Ch. 2 (2-2.4), "Professional Style
+Links to an external site."
+"Avoid These Technical Writing Mistakes"
+[pdf] 
+Plain language mini-module
+
+Submit
+
+    Project One: Orienting to Technical Writing - Due Monday, December 30 [2.5 hours]
+
